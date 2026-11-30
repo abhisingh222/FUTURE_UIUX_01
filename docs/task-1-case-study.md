@@ -75,7 +75,7 @@ These are proposed measures, not observed results:
 - [x] Required fields and native form validation are present.
 - [x] Mobile navigation and responsive layouts are implemented.
 - [x] UX rationale and project documentation are included.
-- [x] GitHub Pages deployment workflow completed successfully for the latest checked commit (28 November 2026).
+- [x] GitHub Pages deployment workflow completed successfully for the latest checked commit (30 November 2026).
 - [ ] Full Figma visual inspection and prototype-interaction audit. Figma MCP editing/inspection is currently blocked by the connected plan's tool-call limit; the file remains accessible through the design link.
 - [ ] Official Task Submission Portal submission. The selection email says the portal will be shared separately; no portal link was present in the provided email/handbook files.
 
