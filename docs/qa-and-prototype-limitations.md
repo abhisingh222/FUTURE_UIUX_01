@@ -3,7 +3,7 @@
 ## Evidence currently available
 - Task 1 website and key responsive interactions were manually checked by the user in the earlier project walkthrough. The enquiry form is a front-end demonstration.
 - Task 2 user confirmed the end-to-end booking flow worked in their browser on 30 November 2026. The flow is a front-end demonstration only.
-- Task 3 source and case-study files were successfully retrieved from the public GitHub repository after upload. This verifies the files exist in GitHub, not that the published Pages deployment or every browser interaction has been independently tested.
+- Task 3 source and case-study files were successfully retrieved from the public GitHub repository after upload. The GitHub Pages workflow for commit `c575fffe9e4add345ca835328c4533ae467fe8df` completed successfully on 30 November 2026. This confirms deployment automation succeeded, not that every browser interaction has been independently tested.
 
 ## What this QA note does not claim
 - It does not claim automated browser testing.
