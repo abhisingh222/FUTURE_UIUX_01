@@ -36,3 +36,11 @@ NivaasCare is a fictional concept. Service details, prices, specialist profiles,
 
 ## Internship submission
 The internship handbook specifies the UI/UX repository naming pattern `FUTURE_UX_TaskNumber` (for example, `FUTURE_UX_02`). The selection email also references `FUTURE_UIUX_01`. This combined working repository retains the email's original repository name; confirm the portal's exact per-task repository expectation before final submission.
+
+
+## Final project and submission resources
+- [Final submission checklist](docs/final-submission-checklist.md)
+- [QA evidence and prototype limitations](docs/qa-and-prototype-limitations.md)
+- [LinkedIn project update drafts](docs/linkedin-post-drafts.md)
+
+Figma-specific editable screens and clickable prototypes are tracked separately as pending. The interactive web prototypes are concept demonstrations using fictional sample data; they are not connected to production services or persistent backends.
