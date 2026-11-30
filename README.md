@@ -14,13 +14,22 @@ This public repository contains the Future Interns UI/UX Design task work for th
 
 The Task 2 prototype includes a welcome/onboarding entry, service and specialist selection, date/time scheduling, booking review, form validation and appointment confirmation. It is a front-end concept only; no real appointment is created and no personal data is transmitted or stored.
 
+
+## Task 3 — CRM / Client Management Dashboard UI
+- [Open the responsive CRM dashboard prototype](https://abhisingh222.github.io/FUTURE_UIUX_01/task-3/)
+- [Task 3 case study and UX rationale](docs/task-3-case-study.md)
+
+The Task 3 prototype includes an overview dashboard, lead pipeline, searchable lead list, client engagement directory, task/follow-up view, and an interactive add-lead flow. It uses fictional sample data and is a front-end demonstration only.
+
 ## Repository structure
 - `index.html`, `services.html`, `contact.html` — Task 1 website pages.
 - `styles.css`, `script.js` — Task 1 website styles and interactions.
 - `task-2/index.html` — Task 2 interactive mobile booking prototype.
+- `task-3/index.html` — Task 3 interactive CRM dashboard prototype.
 - `docs/design-rationale.md` — Task 1 rationale.
 - `docs/task-1-case-study.md` — Task 1 case study and QA checklist.
 - `docs/task-2-case-study.md` — Task 2 case study and UX rationale.
+- `docs/task-3-case-study.md` — Task 3 case study and UX rationale.
 
 ## Important prototype note
 NivaasCare is a fictional concept. Service details, prices, specialist profiles, ratings, availability and contact information are sample content, not verified business information. Task 1's enquiry form and Task 2's appointment flow are front-end demonstrations only. They do not send or store personal data, create real bookings, or contact service providers.
