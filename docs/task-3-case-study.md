@@ -43,7 +43,7 @@ A new opportunity enters the **New** stage. After initial outreach it moves to *
 The web prototype supports navigation between views, adding a lead, searching and filtering lead/client tables, and marking tasks complete. Export/import and deeper client profile actions are illustrative demo actions. All names, companies, monetary values, dates, metrics and activity records are fictional sample data. The prototype does not connect to a real CRM, send messages, store data on a server or create real reminders.
 
 ## Canva visual design
-[Edit the five-page CRM dashboard UI](https://www.canva.com/d/72qHorPWr8HtBFa) | [View design](https://www.canva.com/d/OIXJY4Vf5zLxg7H). The committed Canva design contains five pages: dashboard workflow summary, Leads & Pipeline, Clients & Accounts, and Tasks & Follow-ups. The new screens include sample lead stages and table, client directory and selected account panel, and follow-up task table with due dates and priority. All data is illustrative. These pages are editable layouts, not a live CRM or a wired clickable prototype.
+[Edit the five-page CRM dashboard UI](https://www.canva.com/d/V9SWJm8NKB0ah4D) | [View design](https://www.canva.com/d/JwX08a0YdSdQo2K). The committed Canva design contains five pages: dashboard workflow summary, Leads & Pipeline, Clients & Accounts, and Tasks & Follow-ups. The new screens include sample lead stages and table, client directory and selected account panel, and follow-up task table with due dates and priority. All data is illustrative. These pages are editable layouts, not a live CRM or a wired clickable prototype.
 
 ## QA checklist
 - [x] Desktop dashboard layout
