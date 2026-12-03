@@ -34,6 +34,9 @@ Busy homeowners and renters who want to arrange a trusted home service from a ph
 - Components: rounded service cards, selection chips, progress bars, form fields and full-width primary actions.
 - Layout: 390–410 px mobile canvas with responsive viewport behavior.
 
+## Canva visual design draft
+[Edit the six-page mobile UI draft](https://www.canva.com/d/N3Paa-KDLKM_Ipl) | [View design](https://www.canva.com/d/x54NyX2cguyju9l). The generated design currently contains six mobile pages: welcome, service selection, specialist selection, date/time, address and booking review. It still needs a dedicated contact-details/validation screen and final appointment-confirmation screen, followed by visual and flow review.
+
 ## Interaction prototype
 Open `index.html` in a browser. The service cards, date picker, time slots, back/continue controls, validation and confirmation state are interactive. The UI is a front-end demonstration; it does not authenticate users, check a real calendar, process payment, notify a specialist, or create an actual appointment.
 
