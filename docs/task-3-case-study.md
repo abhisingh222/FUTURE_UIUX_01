@@ -15,45 +15,46 @@ Small agencies often track prospects across spreadsheets, email threads and pers
 ## Main screens / views
 1. **Overview dashboard** — KPI cards, lead pipeline, lead-source breakdown, recent leads and today's follow-ups.
 2. **Leads & pipeline** — searchable/filterable lead table with contact, service, estimated value, stage and next follow-up.
-3. **Clients** — client directory with active project, last activity and engagement health.
-4. **Tasks & follow-ups** — checkable task list and upcoming reminders.
+3. **Clients & accounts** — client directory and selected account detail with primary contact, project status, account owner, last interaction, next milestone and notes.
+4. **Tasks & follow-ups** — today/upcoming/overdue/completed views with due date, owner, priority and status.
 5. **Add lead modal** — captures company, contact, service, estimated value and pipeline stage.
 
 ## Workflow logic
-A new opportunity enters the **New** stage. After initial outreach it moves to **Contacted**, then **Proposal**, and finally **Won** when the work is confirmed. Each lead carries an owner and a next follow-up date/time. Once a lead becomes a client, its active project and engagement health are visible in the client directory. Tasks connect the daily work to the pipeline so that calls, proposal emails and check-ins are not lost.
+A new opportunity enters the **New** stage. After initial outreach it moves to **Contacted**, then **Qualified**, **Proposal**, and finally **Won** or **Lost**. Each lead carries an owner and a next follow-up date/time. Once a lead becomes a client, its active project and engagement health are visible in the client directory. Tasks connect daily work to the pipeline so calls, proposal emails and check-ins are not lost.
 
 ## UX decisions
 - A persistent left navigation separates the four core work areas without hiding context.
-- KPI cards surface the most important business signals before the detailed data.
-- The pipeline uses consistent stage labels and compact lead cards to make progress visible at a glance.
+- KPI cards surface the most important business signals before detailed data.
+- Consistent stage labels make pipeline progress visible at a glance.
 - Tables use clear column labels and restrained status tags to support quick scanning.
 - Search and status filters reduce effort when the lead/client list grows.
 - Follow-up checkboxes provide immediate completion feedback.
-- Responsive layout collapses the sidebar into a horizontal navigation on smaller screens.
+- Responsive layout collapses the sidebar into horizontal navigation on smaller screens.
 - High-priority tasks use a distinct status tag to make urgent actions noticeable.
 
 ## Visual system
-- Primary: Indigo blue for navigation, primary actions and selected states.
-- Background: cool light grey to separate workspace surfaces.
+- Primary: indigo/teal accents for navigation, primary actions and selected states.
+- Background: very light neutral grey to separate workspace surfaces.
 - Cards: white with subtle borders and rounded corners.
-- Typography: system sans-serif with clear hierarchy and compact metadata.
-- Status colors: neutral blue for new, amber for contacted, green for proposal/won, red for at-risk or high-priority states.
+- Typography: clean sans-serif with clear hierarchy and compact metadata.
+- Status colors: restrained blue for new, amber for contacted, green for positive progress and red for overdue/high-priority states.
 
 ## Interaction notes
-The prototype supports navigation between views, adding a lead, searching and filtering lead/client tables, and marking tasks complete. Export/import and deeper client profile actions are illustrative demo actions. All names, companies, monetary values, dates, metrics and activity records are fictional sample data. The prototype does not connect to a real CRM, send messages, store data on a server or create real reminders.
+The web prototype supports navigation between views, adding a lead, searching and filtering lead/client tables, and marking tasks complete. Export/import and deeper client profile actions are illustrative demo actions. All names, companies, monetary values, dates, metrics and activity records are fictional sample data. The prototype does not connect to a real CRM, send messages, store data on a server or create real reminders.
 
-## Canva visual design draft
-[Edit the CRM dashboard UI draft](https://www.canva.com/d/aq5eM1uPtZ9jYCt) | [View design](https://www.canva.com/d/vDkISwBoBrctWpj). The generated Canva design currently contains one overview dashboard page. Separate Leads, Clients and Tasks views plus responsive states still need to be added and reviewed.
+## Canva visual design
+[Edit the five-page CRM dashboard UI](https://www.canva.com/d/72qHorPWr8HtBFa) | [View design](https://www.canva.com/d/OIXJY4Vf5zLxg7H). The committed Canva design contains five pages: dashboard workflow summary, Leads & Pipeline, Clients & Accounts, and Tasks & Follow-ups. The new screens include sample lead stages and table, client directory and selected account panel, and follow-up task table with due dates and priority. All data is illustrative. These pages are editable layouts, not a live CRM or a wired clickable prototype.
 
 ## QA checklist
 - [x] Desktop dashboard layout
-- [x] Responsive navigation and card layout
+- [x] Responsive web navigation and card layout
 - [x] View switching
 - [x] Add-lead validation and insertion
 - [x] Lead/client search and lead status filter
 - [x] Task completion interaction
 - [x] Sample-data and demo-only disclosure
-- [ ] Expand the Canva dashboard draft into Leads, Clients and Tasks views; review responsive states and interactions
+- [x] Canva overview, Leads, Clients and Tasks views created and committed
+- [ ] Final human visual inspection of all Canva page previews and mobile behavior
 
 ## Deliverables
 - Live prototype: `https://abhisingh222.github.io/FUTURE_UIUX_01/task-3/`
