@@ -7,7 +7,7 @@
 
 **Scope:** Homepage, service detail page, contact / lead-capture page, responsive desktop and mobile layouts, and UX rationale.
 
-**Canva visual design:** [Edit website UI](https://www.canva.com/d/rUm0uJ3vq_au0th) | [View design](https://www.canva.com/d/7rjLNesdLfa-LXj). The committed Canva file contains a homepage concept and a separate services / booking-journey page. A fuller multi-slide website presentation is also being generated from this draft; final preview and visual QA are still required.
+**Canva visual design:** [Edit website UI](https://www.canva.com/d/Ar0FUhYrDXdROvI) | [View design](https://www.canva.com/d/XDtAYRFgDfyaOt9). The committed Canva file contains six pages: original homepage visual, desktop services/booking journey, desktop contact/estimate, mobile homepage, mobile services, and mobile contact/estimate. The three editable custom pages use the NivaasCare palette and clear text hierarchy. Final visual inspection and clickable navigation/prototype wiring remain to be checked.
 
 **Previous Figma file:** [NivaasCare — Figma](https://www.figma.com/design/pftUOxZ0eThvlpzZTweT97)
 
@@ -78,11 +78,11 @@ These are proposed measures, not observed results:
 - [x] Mobile navigation and responsive layouts are implemented.
 - [x] UX rationale and project documentation are included.
 - [x] User confirmed the main web navigation and contact/estimate path in browser checks.
-- [x] Canva homepage and services / booking-journey pages created and committed.
-- [ ] Complete and inspect the Canva contact/estimate page and mobile screen variants; review the generated full website presentation when available.
+- [x] Canva six-page website design created and committed, including desktop and mobile services/contact screens.
+- [ ] Visually inspect all six Canva pages and verify text fit, visual balance and navigation.
 - [ ] Official Task Submission Portal submission.
 
 ## Official internship submission requirements
 The selection email instructs the intern to create the public repository **FUTURE_UIUX_01**, upload design files/prototypes/resources, and submit the repository link through the official task submission form. It also requires sharing the offer letter on LinkedIn, tagging Future Interns and using **#futureinterns**. The handbook says all completed tasks must be submitted only through the official Task Submission Portal using the CIN ID. It separately specifies the UI/UX repository naming pattern **FUTURE_UX_TaskNumber**. Because the selection email explicitly names FUTURE_UIUX_01, confirm the conflict in the portal instructions before changing the repository name.
 
-**Current handoff:** The public repository, responsive web prototype and GitHub Pages deployment are in place. The Canva file has two committed pages; the complete multi-page visual handoff and official portal submission still need final verification.
+**Current handoff:** The public repository, responsive web prototype and GitHub Pages deployment are in place. The Canva file has six committed pages covering desktop and mobile home, services and estimate flows; final visual QA and official portal submission still need verification.
