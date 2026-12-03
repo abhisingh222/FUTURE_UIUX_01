@@ -15,17 +15,17 @@ This document tracks the three tasks in the Future Interns UI/UX Design handbook
 - Task 1 live site: https://abhisingh222.github.io/FUTURE_UIUX_01/
 - Task 1 case study: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-1-case-study.md
 - Task 1 rationale: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/design-rationale.md
-- Task 1 Canva UI draft (edit): https://www.canva.com/d/Ar0FUhYrDXdROvI
-- Task 1 Canva UI draft (view): https://www.canva.com/d/XDtAYRFgDfyaOt9
+- Task 1 Canva UI draft (edit): https://www.canva.com/d/_UxdBETh9JG5sPx
+- Task 1 Canva UI draft (view): https://www.canva.com/d/UgFrJhm-Dfz3hdh
 - Task 2 live prototype: https://abhisingh222.github.io/FUTURE_UIUX_01/task-2/
 - Task 2 case study: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-2-case-study.md
 - Task 2 design specification: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-2-figma-design-spec.md
-- Task 2 Canva UI (edit): https://www.canva.com/d/o_ite5YSVIJ48em
-- Task 2 Canva UI (view): https://www.canva.com/d/nfSCUGAAWOsLZCT
+- Task 2 Canva UI (edit): https://www.canva.com/d/rmj0PGbqgc3vkbQ
+- Task 2 Canva UI (view): https://www.canva.com/d/14m9nZmpo5oTRJL
 - Task 3 live prototype: https://abhisingh222.github.io/FUTURE_UIUX_01/task-3/
 - Task 3 case study: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-3-case-study.md
-- Task 3 Canva UI (edit): https://www.canva.com/d/V9SWJm8NKB0ah4D
-- Task 3 Canva UI (view): https://www.canva.com/d/OIXJY4Vf5zLxg7H
+- Task 3 Canva UI (edit): https://www.canva.com/d/NFER9YcLmlsPoO1
+- Task 3 Canva UI (view): https://www.canva.com/d/tZXykCs8ig82vRN
 
 ## Remaining before submission
 
