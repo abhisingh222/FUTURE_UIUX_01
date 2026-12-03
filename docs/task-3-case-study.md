@@ -42,6 +42,9 @@ A new opportunity enters the **New** stage. After initial outreach it moves to *
 ## Interaction notes
 The prototype supports navigation between views, adding a lead, searching and filtering lead/client tables, and marking tasks complete. Export/import and deeper client profile actions are illustrative demo actions. All names, companies, monetary values, dates, metrics and activity records are fictional sample data. The prototype does not connect to a real CRM, send messages, store data on a server or create real reminders.
 
+## Canva visual design draft
+[Edit the CRM dashboard UI draft](https://www.canva.com/d/aq5eM1uPtZ9jYCt) | [View design](https://www.canva.com/d/vDkISwBoBrctWpj). The generated Canva design currently contains one overview dashboard page. Separate Leads, Clients and Tasks views plus responsive states still need to be added and reviewed.
+
 ## QA checklist
 - [x] Desktop dashboard layout
 - [x] Responsive navigation and card layout
@@ -50,7 +53,7 @@ The prototype supports navigation between views, adding a lead, searching and fi
 - [x] Lead/client search and lead status filter
 - [x] Task completion interaction
 - [x] Sample-data and demo-only disclosure
-- [ ] Figma editable frames and clickable prototype (pending Figma access/quota)
+- [ ] Expand the Canva dashboard draft into Leads, Clients and Tasks views; review responsive states and interactions
 
 ## Deliverables
 - Live prototype: `https://abhisingh222.github.io/FUTURE_UIUX_01/task-3/`
