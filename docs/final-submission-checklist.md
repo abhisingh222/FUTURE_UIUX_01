@@ -15,8 +15,8 @@ This document tracks the three tasks in the Future Interns UI/UX Design handbook
 - Task 1 live site: https://abhisingh222.github.io/FUTURE_UIUX_01/
 - Task 1 case study: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-1-case-study.md
 - Task 1 rationale: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/design-rationale.md
-- Task 1 Canva UI draft (edit): https://www.canva.com/d/rUm0uJ3vq_au0th
-- Task 1 Canva UI draft (view): https://www.canva.com/d/7rjLNesdLfa-LXj
+- Task 1 Canva UI draft (edit): https://www.canva.com/d/Ar0FUhYrDXdROvI
+- Task 1 Canva UI draft (view): https://www.canva.com/d/XDtAYRFgDfyaOt9
 - Task 2 live prototype: https://abhisingh222.github.io/FUTURE_UIUX_01/task-2/
 - Task 2 case study: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-2-case-study.md
 - Task 2 design specification: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-2-figma-design-spec.md
@@ -30,7 +30,7 @@ This document tracks the three tasks in the Future Interns UI/UX Design handbook
 ## Remaining before submission
 
 ### Design review
-- [ ] Task 1: visually inspect both Canva pages and the generated full website presentation when available; confirm desktop/mobile hierarchy and navigation.
+- [ ] Task 1: visually inspect all six Canva pages; confirm desktop/mobile hierarchy, text fit and navigation.
 - [ ] Task 2: visually inspect all eight Canva mobile screens; confirm text fit, date consistency and address consistency; note that contact data is illustrative.
 - [ ] Task 3: visually inspect all five Canva pages; confirm table readability, spacing and data hierarchy at presentation size.
 - [ ] Check every Canva edit/view link opens for a reviewer.
