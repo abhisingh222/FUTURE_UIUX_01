@@ -14,7 +14,7 @@ The Canva design now contains six pages: original homepage visual, desktop servi
 ## Task 2 — Mobile App UI for Appointment Booking
 - [Open the mobile appointment-booking prototype](https://abhisingh222.github.io/FUTURE_UIUX_01/task-2/)
 - [Task 2 case study and UX rationale](docs/task-2-case-study.md)
-- [Canva mobile app UI draft — edit](https://www.canva.com/d/rmj0PGbqgc3vkbQ) | [view](https://www.canva.com/d/14m9nZmpo5oTRJL)
+- [Canva mobile app UI draft — edit](https://www.canva.com/d/rykPs8qJqBFFf3M) | [view](https://www.canva.com/d/FL72zqnQDv8kHpv)
 
 The Canva design now contains eight mobile screens: welcome, service selection, specialist selection, date/time, service address, booking review, contact details and request confirmation. The sample date is December 2026 and the sample address is in Noida, Delhi NCR. Contact details are illustrative only; the screen is a visual design, not a connected form. The web prototype supports the interactive front-end flow, including validation and confirmation, but no real appointment is created and no personal data is transmitted or stored.
 
