@@ -4,7 +4,7 @@ if(menu&&nav){
   const setMenu=(open)=>{nav.classList.toggle("open",open);menu.setAttribute("aria-expanded",String(open));menu.setAttribute("aria-label",open?"Close menu":"Open menu");};
   menu.addEventListener("click",()=>setMenu(!nav.classList.contains("open")));
   nav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>setMenu(false)));
-  document.addEventListener("keydown",event=>{if(event.key==="Escape")setMenu(false);});
+  document.addEventListener("keydown",event=>{if(event.key==="Escape"&&nav.classList.contains("open")){setMenu(false);menu.focus();}});
 }
 const params=new URLSearchParams(location.search);
 const select=document.querySelector("#service");
