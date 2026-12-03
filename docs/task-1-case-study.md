@@ -7,7 +7,7 @@
 
 **Scope:** Homepage, service detail page, contact / lead-capture page, responsive desktop and mobile layouts, and UX rationale.
 
-**Canva visual design:** [Edit website UI](https://www.canva.com/d/Ar0FUhYrDXdROvI) | [View design](https://www.canva.com/d/XDtAYRFgDfyaOt9). The committed Canva file contains six pages: original homepage visual, desktop services/booking journey, desktop contact/estimate, mobile homepage, mobile services, and mobile contact/estimate. The three editable custom pages use the NivaasCare palette and clear text hierarchy. Final visual inspection and clickable navigation/prototype wiring remain to be checked.
+**Canva visual design:** [Edit website UI](https://www.canva.com/d/_UxdBETh9JG5sPx) | [View design](https://www.canva.com/d/UgFrJhm-Dfz3hdh). The committed Canva file contains six pages: original homepage visual, desktop services/booking journey, desktop contact/estimate, mobile homepage, mobile services, and mobile contact/estimate. The three editable custom pages use the NivaasCare palette and clear text hierarchy. Final visual inspection and clickable navigation/prototype wiring remain to be checked.
 
 **Previous Figma file:** [NivaasCare — Figma](https://www.figma.com/design/pftUOxZ0eThvlpzZTweT97)
 
