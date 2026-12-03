@@ -6,7 +6,7 @@ This document tracks the three tasks in the Future Interns UI/UX Design handbook
 
 | Task | Required deliverable | Current artifact | Status |
 |---|---|---|---|
-| 1 — Local Service Business Website Redesign | Homepage, service page, contact/lead page, rationale | Live responsive website, source, case study, rationale, Canva homepage + services/booking page | Web prototype user-tested; Canva design has two pages; full visual QA and navigation linking remain |
+| 1 — Local Service Business Website Redesign | Homepage, service page, contact/lead page, rationale | Live responsive website, source, case study, rationale, six-page Canva design covering desktop and mobile home, services and estimate flows | Web prototype manually checked by user; final Canva visual inspection, reviewer-link access and navigation wiring remain |
 | 2 — Mobile App UI for Appointment Booking | Onboarding, service/specialist, date/time, address, confirmation, rationale | Live interactive booking prototype, case study, Canva eight-screen mobile UI | Main web flow user-tested; Canva covers welcome, service, specialist, date/time, address, review, contact and confirmation |
 | 3 — CRM / Client Management Dashboard UI | Overview, lead pipeline, client list, task/follow-up screens, rationale | Responsive CRM prototype, case study, five-page Canva dashboard design | Main web flow user-tested; Canva covers overview, leads, clients, tasks and workflow summary |
 
