@@ -6,7 +6,7 @@ This public repository contains the Future Interns UI/UX Design task work for th
 - [Live website](https://abhisingh222.github.io/FUTURE_UIUX_01/)
 - [Task 1 case study](docs/task-1-case-study.md)
 - [UX design rationale](docs/design-rationale.md)
-- [Canva website UI draft — edit](https://www.canva.com/d/w1TCic5-eUAuCTa) | [view](https://www.canva.com/d/RXgBPy6ACkVcIBi)
+- [Canva website UI draft — edit](https://www.canva.com/d/rUm0uJ3vq_au0th) | [view](https://www.canva.com/d/7rjLNesdLfa-LXj)
 - [Previous Figma file](https://www.figma.com/design/pftUOxZ0eThvlpzZTweT97)
 
 The Canva draft now contains a homepage concept and a separate services / booking journey page. A fuller multi-screen website presentation is being generated; final visual review and navigation/prototype linking remain outstanding.
@@ -14,14 +14,14 @@ The Canva draft now contains a homepage concept and a separate services / bookin
 ## Task 2 — Mobile App UI for Appointment Booking
 - [Open the mobile appointment-booking prototype](https://abhisingh222.github.io/FUTURE_UIUX_01/task-2/)
 - [Task 2 case study and UX rationale](docs/task-2-case-study.md)
-- [Canva mobile app UI draft — edit](https://www.canva.com/d/N3Paa-KDLKM_Ipl) | [view](https://www.canva.com/d/x54NyX2cguyju9l)
+- [Canva mobile app UI draft — edit](https://www.canva.com/d/o_ite5YSVIJ48em) | [view](https://www.canva.com/d/nfSCUGAAWOsLZCT)
 
 The Canva design now contains eight mobile screens: welcome, service selection, specialist selection, date/time, service address, booking review, contact details and request confirmation. The sample date is December 2026 and the sample address is in Noida, Delhi NCR. Contact details are illustrative only; the screen is a visual design, not a connected form. The web prototype supports the interactive front-end flow, including validation and confirmation, but no real appointment is created and no personal data is transmitted or stored.
 
 ## Task 3 — CRM / Client Management Dashboard UI
 - [Open the responsive CRM dashboard prototype](https://abhisingh222.github.io/FUTURE_UIUX_01/task-3/)
 - [Task 3 case study and UX rationale](docs/task-3-case-study.md)
-- [Canva CRM dashboard UI — edit](https://www.canva.com/d/72qHorPWr8HtBFa) | [view](https://www.canva.com/d/OIXJY4Vf5zLxg7H)
+- [Canva CRM dashboard UI — edit](https://www.canva.com/d/V9SWJm8NKB0ah4D) | [view](https://www.canva.com/d/JwX08a0YdSdQo2K)
 
 The Canva design now contains five pages: dashboard overview, leads & pipeline, clients & accounts, tasks & follow-ups, and a combined workflow summary. The visual pages use illustrative CRM records only. The responsive web prototype includes view switching, lead search/filtering, add-lead validation and task completion interactions. It does not connect to a live CRM, send email, persist records on a server or schedule real reminders.
 
