@@ -39,7 +39,7 @@ Busy homeowners and renters who want to arrange a home service from a phone with
 - Layout: mobile portrait screens designed around a narrow smartphone viewport.
 
 ## Canva visual design
-[Edit the eight-screen mobile UI](https://www.canva.com/d/rmj0PGbqgc3vkbQ) | [View design](https://www.canva.com/d/14m9nZmpo5oTRJL). The committed Canva design contains eight pages: welcome, service selection, specialist selection, date/time, service address, booking review, contact details and request confirmation. The sample date is **3 December 2026** and the sample service address is **Sector 62, Noida, Uttar Pradesh 201309**, consistent with the Delhi NCR concept. The contact number and email are fictional examples. The confirmation screen is a visual demo state, not a real booking receipt.
+[Edit the eight-screen mobile UI](https://www.canva.com/d/rykPs8qJqBFFf3M) | [View design](https://www.canva.com/d/FL72zqnQDv8kHpv). The committed Canva design contains eight pages: welcome, service selection, specialist selection, date/time, service address, booking review, contact details and request confirmation. The sample date is **3 December 2026** and the sample service address is **Sector 62, Noida, Uttar Pradesh 201309**, consistent with the Delhi NCR concept. The contact number and email are fictional examples. The confirmation screen is a visual demo state, not a real booking receipt.
 
 ## Interaction prototype
 Open `index.html` in a browser. The service cards, date picker, time slots, back/continue controls, validation and confirmation state are interactive. The UI is a front-end demonstration; it does not authenticate users, check a real calendar, process payment, notify a specialist, or create an actual appointment.
