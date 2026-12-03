@@ -3,11 +3,11 @@
 ## Project overview
 **Brief:** Redesign a local service business website with a strong focus on lead generation and conversion optimization.
 
-**Concept:** NivaasCare is a fictional home-cleaning service concept for Delhi NCR. The proposed website helps visitors understand available cleaning services and request an estimate.
+**Concept:** NivaasCare is a fictional home-services concept for Delhi NCR. The proposed website helps visitors understand available services and request an estimate.
 
 **Scope:** Homepage, service detail page, contact / lead-capture page, responsive desktop and mobile layouts, and UX rationale.
 
-**Canva visual draft:** [Edit website UI](https://www.canva.com/d/w1TCic5-eUAuCTa) | [View design](https://www.canva.com/d/RXgBPy6ACkVcIBi). This is currently a one-page visual draft; separate services/contact pages and navigation prototype still need to be added and reviewed.
+**Canva visual design:** [Edit website UI](https://www.canva.com/d/w1TCic5-eUAuCTa) | [View design](https://www.canva.com/d/RXgBPy6ACkVcIBi). The committed Canva file contains a homepage concept and a separate services / booking-journey page. A fuller multi-slide website presentation is also being generated from this draft; final preview and visual QA are still required.
 
 **Previous Figma file:** [NivaasCare — Figma](https://www.figma.com/design/pftUOxZ0eThvlpzZTweT97)
 
@@ -16,19 +16,19 @@
 **Live preview:** [GitHub Pages website](https://abhisingh222.github.io/FUTURE_UIUX_01/)
 
 ## Problem statement
-People looking for home-cleaning help need to quickly understand what services are offered, what each service covers, whether the provider serves their locality, and how to request a quote. Vague service descriptions and unclear next steps create friction and can cause visitors to leave before enquiring.
+People looking for home-service support need to quickly understand what services are offered, what each service covers, whether the provider serves their locality, and how to request an estimate. Vague service descriptions and unclear next steps create friction and can cause visitors to leave before enquiring.
 
 ## UX goals
 1. Communicate the service and its value immediately.
-2. Make the three core service categories easy to compare and explore.
+2. Make the core service categories easy to compare and explore.
 3. Place a clear estimate-request action at key decision points.
 4. Collect only the details needed to follow up on an enquiry.
 5. Keep the experience readable and usable on smaller screens.
 
 ## Primary audience and needs
-- Busy households comparing local home-cleaning options.
+- Busy households comparing local home-service options.
 - People preparing for a seasonal refresh or move-in.
-- Visitors who know the room or area they need cleaned but are unsure which service to choose.
+- Visitors who know the room or area they need help with but are unsure which service to choose.
 
 These are design assumptions for the concept, not findings from user research.
 
@@ -38,7 +38,7 @@ These are design assumptions for the concept, not findings from user research.
 3. **Contact:** selected service (when arriving from a service link) → contact and locality details → enquiry confirmation state.
 
 ## Conversion decisions
-- **Single primary action:** “Get a free estimate” is repeated in the navigation, hero and closing CTA.
+- **Single primary action:** “Get an estimate” is repeated in the navigation, hero and closing CTA.
 - **Progressive detail:** the homepage gives a short overview; the service page provides more context before the visitor commits.
 - **Contextual enquiry:** service links pass the selected service into the contact page, reducing repeated decisions.
 - **Low-friction form:** name, phone, email, service and locality are required; the message field is optional.
@@ -47,7 +47,7 @@ These are design assumptions for the concept, not findings from user research.
 ## Visual and responsive system
 - Forest-green and warm-neutral palette communicates calm, care and reliability.
 - Manrope headings and DM Sans body text establish a clear hierarchy.
-- Repeated spacing, card and CTA treatments make the three pages feel like one system.
+- Repeated spacing, card and CTA treatments make the pages feel like one system.
 - Desktop layouts use wider two-column compositions; mobile layouts stack content and collapse navigation.
 - Interactive controls include visible keyboard focus and reduced-motion support.
 
@@ -67,21 +67,22 @@ These are proposed measures, not observed results:
 - Mobile vs desktop enquiry completion.
 
 ## Prototype limitations and launch requirements
-- NivaasCare, its email, phone number, service area and operational statements are sample concept content and must be replaced with verified business information.
+- NivaasCare, its contact details, service area and operational statements are sample concept content and must be replaced with verified business information.
 - The enquiry form is front-end only. It validates fields and displays an explanatory demo state; it does not transmit or store enquiries.
 - Before production, connect a secure form endpoint, publish a privacy notice, verify service coverage and scope, and test the booking process with real users.
 
 ## Validation checklist
-- [x] Homepage, service page and contact / lead page exist.
+- [x] Homepage, service page and contact / lead page exist in the live web prototype.
 - [x] Service-specific links lead to the contact form with the selected service prefilled.
 - [x] Required fields and native form validation are present.
 - [x] Mobile navigation and responsive layouts are implemented.
 - [x] UX rationale and project documentation are included.
-- [x] GitHub Pages deployment workflow completed successfully for the latest checked commit (30 November 2026).
-- [ ] Expand and review the Canva visual draft into homepage, services and contact pages, then verify navigation and mobile layouts. The current Canva file is a one-page draft, not a completed multi-page prototype.
-- [ ] Official Task Submission Portal submission. The selection email says the portal will be shared separately; no portal link was present in the provided email/handbook files.
+- [x] User confirmed the main web navigation and contact/estimate path in browser checks.
+- [x] Canva homepage and services / booking-journey pages created and committed.
+- [ ] Complete and inspect the Canva contact/estimate page and mobile screen variants; review the generated full website presentation when available.
+- [ ] Official Task Submission Portal submission.
 
 ## Official internship submission requirements
-The selection email instructs the intern to create the public repository **FUTURE_UIUX_01**, upload design files/prototypes/resources, and submit the repository link through the official task submission form. It also requires sharing the offer letter on LinkedIn, tagging Future Interns and using **#futureinterns**. The handbook says all completed tasks must be submitted only through the official Task Submission Portal using the CIN ID. It separately specifies the UI/UX repository naming pattern **FUTURE_UX_TaskNumber**. Because the selection email explicitly names FUTURE_UIUX_01, do not rename the existing repository without confirming the conflict with the program.
+The selection email instructs the intern to create the public repository **FUTURE_UIUX_01**, upload design files/prototypes/resources, and submit the repository link through the official task submission form. It also requires sharing the offer letter on LinkedIn, tagging Future Interns and using **#futureinterns**. The handbook says all completed tasks must be submitted only through the official Task Submission Portal using the CIN ID. It separately specifies the UI/UX repository naming pattern **FUTURE_UX_TaskNumber**. Because the selection email explicitly names FUTURE_UIUX_01, confirm the conflict in the portal instructions before changing the repository name.
 
-**Current handoff:** The public repository and GitHub Pages deployment are in place. The official portal submission and final Figma visual audit are not confirmed complete.
+**Current handoff:** The public repository, responsive web prototype and GitHub Pages deployment are in place. The Canva file has two committed pages; the complete multi-page visual handoff and official portal submission still need final verification.
