@@ -6,10 +6,10 @@ This public repository contains the Future Interns UI/UX Design task work for th
 - [Live website](https://abhisingh222.github.io/FUTURE_UIUX_01/)
 - [Task 1 case study](docs/task-1-case-study.md)
 - [UX design rationale](docs/design-rationale.md)
-- [Canva website UI draft — edit](https://www.canva.com/d/rUm0uJ3vq_au0th) | [view](https://www.canva.com/d/7rjLNesdLfa-LXj)
+- [Canva website UI draft — edit](https://www.canva.com/d/Ar0FUhYrDXdROvI) | [view](https://www.canva.com/d/XDtAYRFgDfyaOt9)
 - [Previous Figma file](https://www.figma.com/design/pftUOxZ0eThvlpzZTweT97)
 
-The Canva draft now contains a homepage concept and a separate services / booking journey page. A fuller multi-screen website presentation is being generated; final visual review and navigation/prototype linking remain outstanding.
+The Canva design now contains six pages: original homepage visual, desktop services/booking journey, desktop contact/estimate, mobile homepage, mobile services, and mobile contact/estimate. The editor pages are saved; final visual review and navigation/prototype linking remain outstanding.
 
 ## Task 2 — Mobile App UI for Appointment Booking
 - [Open the mobile appointment-booking prototype](https://abhisingh222.github.io/FUTURE_UIUX_01/task-2/)
