@@ -6,7 +6,7 @@
 - Task 3 user confirmed the dashboard, Leads / Clients views, search/filters and Add Lead form during browser checks. The CRM prototype is a front-end demonstration only.
 - The latest Canva Task 2 design has eight pages: welcome, service, specialist, date/time, address, review, contact details and request confirmation. The date and Noida sample address are consistent.
 - The latest Canva Task 3 design has five pages: dashboard workflow summary, Leads & Pipeline, Clients & Accounts, and Tasks & Follow-ups. The new pages contain illustrative records and formatted text hierarchy.
-- The Canva Task 1 design has a homepage concept and a separate services / booking-journey page. A larger multi-slide website presentation is being generated; final review is still outstanding.
+- The Canva Task 1 design has six pages: original homepage visual, desktop services/estimate, mobile homepage, mobile services and mobile estimate. Final visual review is still outstanding.
 - GitHub documentation was updated to reflect current design coverage and prototype limitations. A latest deployment check is still required after these documentation commits.
 
 ## What this QA note does not claim
