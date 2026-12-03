@@ -7,7 +7,9 @@
 
 **Scope:** Homepage, service detail page, contact / lead-capture page, responsive desktop and mobile layouts, and UX rationale.
 
-**Design file:** [NivaasCare — Figma](https://www.figma.com/design/pftUOxZ0eThvlpzZTweT97)
+**Canva visual draft:** [Edit website UI](https://www.canva.com/d/w1TCic5-eUAuCTa) | [View design](https://www.canva.com/d/RXgBPy6ACkVcIBi). This is currently a one-page visual draft; separate services/contact pages and navigation prototype still need to be added and reviewed.
+
+**Previous Figma file:** [NivaasCare — Figma](https://www.figma.com/design/pftUOxZ0eThvlpzZTweT97)
 
 **Prototype / repository:** [FUTURE_UIUX_01 on GitHub](https://github.com/abhisingh222/FUTURE_UIUX_01)
 
@@ -76,7 +78,7 @@ These are proposed measures, not observed results:
 - [x] Mobile navigation and responsive layouts are implemented.
 - [x] UX rationale and project documentation are included.
 - [x] GitHub Pages deployment workflow completed successfully for the latest checked commit (30 November 2026).
-- [ ] Full Figma visual inspection and prototype-interaction audit. Figma MCP editing/inspection is currently blocked by the connected plan's tool-call limit; the file remains accessible through the design link.
+- [ ] Expand and review the Canva visual draft into homepage, services and contact pages, then verify navigation and mobile layouts. The current Canva file is a one-page draft, not a completed multi-page prototype.
 - [ ] Official Task Submission Portal submission. The selection email says the portal will be shared separately; no portal link was present in the provided email/handbook files.
 
 ## Official internship submission requirements
