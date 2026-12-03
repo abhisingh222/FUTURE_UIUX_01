@@ -1,33 +1,40 @@
 # Final Internship Submission Checklist — UI/UX Design
 
-This document tracks the three tasks in the Future Interns UI/UX Design handbook. Figma-specific work is intentionally listed as pending while Figma access/tool quota is unavailable.
+This document tracks the three tasks in the Future Interns UI/UX Design handbook. Canva is being used as the alternative design tool because Figma access/tool quota was unavailable. Canva drafts now exist, but their completeness and prototype interactions still require review.
 
 ## Task deliverables
 
 | Task | Required deliverable | Current artifact | Non-Figma status |
 |---|---|---|---|
-| 1 — Local Service Business Website Redesign | Homepage, service page, contact/lead page, rationale | Live website, source, case study and rationale | Prepared; browser re-test before submission |
-| 2 — Mobile App UI for Appointment Booking | Onboarding, service/specialist, date/time, confirmation, rationale | Live interactive booking prototype and case study | Prepared; end-to-end flow was user-tested in chat |
-| 3 — CRM / Client Management Dashboard UI | Lead pipeline, client list, task/follow-up screens, rationale | Responsive CRM prototype and case study | Prepared; browser re-test before submission |
+| 1 — Local Service Business Website Redesign | Homepage, service page, contact/lead page, rationale | Live website, source, case study, rationale, Canva one-page website UI draft | Code prototype tested by user; Canva draft needs multi-page coverage and visual review |
+| 2 — Mobile App UI for Appointment Booking | Onboarding, service/specialist, date/time, confirmation, rationale | Live interactive booking prototype, case study, Canva six-page mobile UI draft | Six pages created; contact details and final confirmation screen need coverage/review |
+| 3 — CRM / Client Management Dashboard UI | Lead pipeline, client list, task/follow-up screens, rationale | Responsive CRM prototype, case study, Canva one-page dashboard UI draft | Code prototype tested by user; Canva draft needs separate view coverage and visual review |
 
 ## Links
 
 - Task 1 live site: https://abhisingh222.github.io/FUTURE_UIUX_01/
 - Task 1 case study: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-1-case-study.md
 - Task 1 rationale: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/design-rationale.md
+- Task 1 Canva UI draft (edit): https://www.canva.com/d/w1TCic5-eUAuCTa
+- Task 1 Canva UI draft (view): https://www.canva.com/d/RXgBPy6ACkVcIBi
 - Task 2 live prototype: https://abhisingh222.github.io/FUTURE_UIUX_01/task-2/
 - Task 2 case study: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-2-case-study.md
-- Task 2 Figma specification: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-2-figma-design-spec.md
+- Task 2 design specification: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-2-figma-design-spec.md
+- Task 2 Canva UI draft (edit): https://www.canva.com/d/N3Paa-KDLKM_Ipl
+- Task 2 Canva UI draft (view): https://www.canva.com/d/x54NyX2cguyju9l
 - Task 3 live prototype: https://abhisingh222.github.io/FUTURE_UIUX_01/task-3/
 - Task 3 case study: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-3-case-study.md
+- Task 3 Canva UI draft (edit): https://www.canva.com/d/aq5eM1uPtZ9jYCt
+- Task 3 Canva UI draft (view): https://www.canva.com/d/vDkISwBoBrctWpj
 
 ## Remaining before submission
 
-### Figma-only
-- [ ] Task 1: make key navigation links clickable in the Figma prototype and verify transitions.
-- [ ] Task 2: create editable mobile frames and connect the booking flow.
-- [ ] Task 3: create editable dashboard frames and connect navigation/interactions.
-- [ ] Add final Figma links to the relevant case studies/README after prototype verification.
+### Canva design follow-up
+- [ ] Task 1: expand the current one-page Canva website draft into separate homepage, services and contact/estimate pages; review mobile layouts and navigation.
+- [ ] Task 2: review the six-page Canva mobile draft; add/confirm contact-details validation and final appointment-confirmation screens; verify the complete flow.
+- [ ] Task 3: expand the current one-page Canva dashboard draft into overview, leads, clients and tasks/follow-ups views; review responsive layout and interactions.
+- [ ] Check all Canva designs visually in the editor and confirm the shared links open for reviewers.
+- [ ] Replace remaining Figma-only wording/links in documentation if Canva is accepted by the evaluator.
 
 ### Account / portal actions
 - [ ] Confirm the official portal's per-task repository naming requirement. The handbook specifies `FUTURE_UX_TaskNumber` (for example `FUTURE_UX_02`); the selection email previously referenced `FUTURE_UIUX_01`. Do not rename or split repositories until the portal instructions are checked.
@@ -68,4 +75,4 @@ This document tracks the three tasks in the Future Interns UI/UX Design handbook
 The three prototypes are front-end demonstrations. They do not connect to a production backend, send messages, create real appointments, persist CRM data, or schedule real reminders. Sample business names, contacts, prices, dates, ratings, pipeline metrics and availability are illustrative. Do not describe these demos as production systems.
 
 ## Submission readiness rule
-A task is ready to submit only after its Figma/design deliverable requirement is satisfied (or the official evaluator confirms a code prototype is acceptable), the live link is checked in a browser, the repository naming requirement is met, and the official portal submission is completed.
+A task is ready to submit only after its required design deliverable is complete and reviewed (or the official evaluator confirms a code prototype is acceptable), the live link is checked in a browser, the repository naming requirement is met, and the official portal submission is completed. The Canva links currently point to draft designs, not final verified prototypes.
