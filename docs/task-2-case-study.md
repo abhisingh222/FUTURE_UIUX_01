@@ -1,41 +1,45 @@
 # Task 2 — NivaasCare Appointment Booking App
 
 ## Overview
-A mobile-first appointment-booking experience for NivaasCare, the fictional home-cleaning and home-services brand established in Task 1. The app prototype turns the website's enquiry-led journey into a structured booking flow.
+A mobile-first appointment-booking experience for NivaasCare, the fictional home-services brand established in Task 1. The app prototype turns the website's enquiry-led journey into a structured booking flow.
 
 ## Problem
 A customer looking for home help needs to understand service options, identify a suitable specialist, choose a convenient slot, and know what happens after booking. A long generic enquiry form makes those decisions feel uncertain.
 
 ## Target user
-Busy homeowners and renters who want to arrange a trusted home service from a phone with minimal effort. This is a design assumption for the concept, not research-backed demographic data.
+Busy homeowners and renters who want to arrange a home service from a phone with minimal effort. This is a design assumption for the concept, not research-backed demographic data.
 
 ## Primary user flow
-1. Welcome: explain the benefit and let users explore without forcing account creation.
-2. Service: choose a service and review a recommended specialist with a rating and availability cue.
-3. Schedule: select a date and available time slot, then provide the service address.
-4. Details and confirmation: review the booking summary, enter contact details, validate the phone number, and see a clear confirmation state.
+1. **Welcome:** explain the benefit and let users explore without forcing account creation.
+2. **Service:** choose a service and review a recommended specialist with a rating and availability cue.
+3. **Specialist:** compare the selected professional and service details.
+4. **Schedule:** select a date and available time slot.
+5. **Address:** enter the Delhi NCR service location.
+6. **Review:** check service, specialist, date, time and address before proceeding.
+7. **Contact details:** enter name, Indian mobile number and optional email; the sample screen clearly identifies illustrative contact data.
+8. **Request confirmation:** show a confirmation-style receipt and repeat the sample appointment details.
 
 ## UX decisions
 - **Guest-first entry:** avoids an unnecessary sign-up barrier before the user understands the service.
-- **Three-step progress indicator:** communicates how much work remains and keeps the task focused.
+- **Progress indicator:** communicates how much work remains and keeps the task focused.
 - **Service cards:** make options scannable and show indicative starting prices and duration.
 - **Specialist preview:** adds a human trust cue before commitment.
 - **Date and time separation:** reduces cognitive load by handling one scheduling decision at a time.
 - **Unavailable slot state:** demonstrates that booked times cannot be selected.
-- **Review before confirmation:** makes service, specialist, date, time and indicative price visible together.
-- **Inline validation:** prevents incomplete contact details from being submitted.
-- **Confirmation receipt:** gives a reference ID and restates the appointment details.
+- **Review before confirmation:** makes service, specialist, date, time and address visible together.
+- **Contact capture:** separates customer details from service selection and marks the email as optional.
+- **Confirmation receipt:** gives a clear final state and restates the selected details.
 
 ## Visual system
 - Brand: NivaasCare.
 - Primary: deep green for trust, actions and selected states.
 - Background: warm off-white with pale mint surfaces.
-- Typography: system sans-serif with clear size and weight hierarchy.
-- Components: rounded service cards, selection chips, progress bars, form fields and full-width primary actions.
-- Layout: 390–410 px mobile canvas with responsive viewport behavior.
+- Typography: clean sans-serif with clear size and weight hierarchy.
+- Components: rounded service cards, selection chips, progress indicators, form fields and full-width primary actions.
+- Layout: mobile portrait screens designed around a narrow smartphone viewport.
 
-## Canva visual design draft
-[Edit the six-page mobile UI draft](https://www.canva.com/d/N3Paa-KDLKM_Ipl) | [View design](https://www.canva.com/d/x54NyX2cguyju9l). The generated design currently contains six mobile pages: welcome, service selection, specialist selection, date/time, address and booking review. It still needs a dedicated contact-details/validation screen and final appointment-confirmation screen, followed by visual and flow review.
+## Canva visual design
+[Edit the eight-screen mobile UI](https://www.canva.com/d/N3Paa-KDLKM_Ipl) | [View design](https://www.canva.com/d/x54NyX2cguyju9l). The committed Canva design contains eight pages: welcome, service selection, specialist selection, date/time, service address, booking review, contact details and request confirmation. The sample date is **3 December 2026** and the sample service address is **Sector 62, Noida, Uttar Pradesh 201309**, consistent with the Delhi NCR concept. The contact number and email are fictional examples. The confirmation screen is a visual demo state, not a real booking receipt.
 
 ## Interaction prototype
 Open `index.html` in a browser. The service cards, date picker, time slots, back/continue controls, validation and confirmation state are interactive. The UI is a front-end demonstration; it does not authenticate users, check a real calendar, process payment, notify a specialist, or create an actual appointment.
@@ -56,4 +60,4 @@ Open `index.html` in a browser. The service cards, date picker, time slots, back
 - Cancellation and no-show rates after a real backend is connected.
 
 ## Limitations
-This is a concept prototype using sample services, sample prices, sample specialist profiles and illustrative availability. No real customer, provider or appointment data is used. Usability testing with target users and operational validation are still required.
+This is a concept prototype using sample services, sample prices, sample specialist profiles and illustrative availability. No real customer, provider or appointment data is used. The contact and confirmation Canva screens are visual layouts only; no data is transmitted. Usability testing with target users and operational validation are still required.
