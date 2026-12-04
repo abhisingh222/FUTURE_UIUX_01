@@ -7,7 +7,7 @@
 
 **Scope:** Homepage, service detail page, contact / lead-capture page, responsive desktop and mobile layouts, and UX rationale.
 
-**Canva visual design:** [Edit website UI](https://www.canva.com/d/7XdsBVL-1NScyLh) | [View design](https://www.canva.com/d/Cr4buFpjXPVBNUO). The committed Canva file contains six pages: original homepage visual, desktop services/booking journey, desktop contact/estimate, mobile homepage, mobile services, and mobile contact/estimate. The three editable custom pages use the NivaasCare palette and clear text hierarchy. Final visual inspection and clickable navigation/prototype wiring remain to be checked.
+**Canva visual design:** [Edit website UI](https://www.canva.com/d/7XdsBVL-1NScyLh) | [View design](https://www.canva.com/d/Cr4buFpjXPVBNUO). The committed Canva file contains six pages: original homepage visual, desktop services/booking journey, desktop contact/estimate, mobile homepage, mobile services, and mobile contact/estimate. The desktop/mobile screenshots supplied in chat covering Home, Services and Contact/Estimate were reviewed; the user accepted the design as-is. This is screenshot-based visual review. External reviewer access to the Canva view link and in-editor clickable navigation have not been independently verified.
 
 **Previous Figma file:** [NivaasCare — Figma](https://www.figma.com/design/pftUOxZ0eThvlpzZTweT97)
 
@@ -79,10 +79,11 @@ These are proposed measures, not observed results:
 - [x] UX rationale and project documentation are included.
 - [x] User confirmed the main web navigation and contact/estimate path in browser checks.
 - [x] Canva six-page website design created and committed, including desktop and mobile services/contact screens.
-- [ ] Visually inspect all six Canva pages and verify text fit, visual balance and navigation.
+- [x] Review the desktop/mobile screenshots supplied in chat for Home, Services and Contact/Estimate; user accepted the design as-is.
+- [ ] Independently verify the public Canva view link opens for an external reviewer; in-editor click wiring is not verified.
 - [ ] Official Task Submission Portal submission.
 
 ## Official internship submission requirements
 The selection email instructs the intern to create the public repository **FUTURE_UIUX_01**, upload design files/prototypes/resources, and submit the repository link through the official task submission form. It also requires sharing the offer letter on LinkedIn, tagging Future Interns and using **#futureinterns**. The handbook says all completed tasks must be submitted only through the official Task Submission Portal using the CIN ID. It separately specifies the UI/UX repository naming pattern **FUTURE_UX_TaskNumber**. Because the selection email explicitly names FUTURE_UIUX_01, confirm the conflict in the portal instructions before changing the repository name.
 
-**Current handoff:** The public repository, responsive web prototype and GitHub Pages deployment are in place. The Canva file has six committed pages covering desktop and mobile home, services and estimate flows; final visual QA and official portal submission still need verification.
+**Current handoff:** The public repository, responsive web prototype and GitHub Pages deployment are in place. The six-page Canva design has received screenshot-based desktop/mobile review and was accepted by the user. External reviewer-link access and official portal submission remain unverified.
