@@ -1,12 +1,12 @@
 # Final Internship Submission Checklist — UI/UX Design
 
-This document tracks the three tasks in the Future Interns UI/UX Design handbook. Canva is being used as the alternative design tool because Figma access/tool quota was unavailable. The editable Canva designs have been expanded; final human visual inspection and official submission checks remain.
+This document tracks the three tasks in the Future Interns UI/UX Design handbook. Canva is being used as the alternative design tool because Figma access/tool quota was unavailable. Task 1 desktop/mobile screenshots have been visually reviewed; public reviewer-link access and official submission checks remain.
 
 ## Task deliverables
 
 | Task | Required deliverable | Current artifact | Status |
 |---|---|---|---|
-| 1 — Local Service Business Website Redesign | Homepage, service page, contact/lead page, rationale | Live responsive website, source, case study, rationale, six-page Canva design covering desktop and mobile home, services and estimate flows | Web prototype manually checked by user; final Canva visual inspection, reviewer-link access and navigation wiring remain |
+| 1 — Local Service Business Website Redesign | Homepage, service page, contact/lead page, rationale | Live responsive website, source, case study, rationale, six-page Canva design covering desktop and mobile home, services and estimate flows | Web prototype manually checked by user; desktop/mobile screenshot review completed; public reviewer-link access and Canva navigation wiring not independently verified |
 | 2 — Mobile App UI for Appointment Booking | Onboarding, service/specialist, date/time, address, confirmation, rationale | Live interactive booking prototype, case study, Canva eight-screen mobile UI | Main web flow user-tested; Canva covers welcome, service, specialist, date/time, address, review, contact and confirmation |
 | 3 — CRM / Client Management Dashboard UI | Overview, lead pipeline, client list, task/follow-up screens, rationale | Responsive CRM prototype, case study, five-page Canva dashboard design | Main web flow user-tested; Canva covers overview, leads, clients, tasks and workflow summary |
 
@@ -30,11 +30,12 @@ This document tracks the three tasks in the Future Interns UI/UX Design handbook
 ## Remaining before submission
 
 ### Design review
-- [ ] Task 1: visually inspect all six Canva pages; confirm desktop/mobile hierarchy, text fit and navigation.
+- [x] Task 1: review the desktop/mobile screenshots supplied in chat for Home, Services and Contact/Estimate; overall layout accepted by the user. This is screenshot-based review, not an independent editor audit of every Canva page.
+- [ ] Task 1: independently verify that the public Canva view link opens for an external reviewer.
 - [ ] Task 2: visually inspect all eight Canva mobile screens; confirm text fit, date consistency and address consistency; note that contact data is illustrative.
 - [ ] Task 3: visually inspect all five Canva pages; confirm table readability, spacing and data hierarchy at presentation size.
 - [ ] Check every Canva edit/view link opens for a reviewer.
-- [ ] Wire actual clickable navigation in Canva only if supported by the connected editor; the live web prototypes already provide the interactive flow.
+- [ ] Canva clickable navigation is not independently verified; the live web prototype already provides the interactive flow. Only add Canva wiring if the editor supports it and the evaluator requires it.
 - [ ] Replace remaining Figma-only wording/links in documentation if Canva is accepted by the evaluator.
 
 ### Account / portal actions
@@ -50,7 +51,7 @@ This document tracks the three tasks in the Future Interns UI/UX Design handbook
 - [x] Header navigation and primary CTA flow tested by user.
 - [x] Service enquiry preselection and form feedback implemented.
 - [x] Mobile menu and responsive layout tested by user.
-- [ ] Repeat full browser QA after final visual changes.
+- [x] User confirmed the Home, Services and Contact/Estimate journey and responsive layout in browser checks. No further visual changes are planned.
 
 ### Task 2
 - [x] Welcome/onboarding, service and specialist selection implemented.
@@ -72,4 +73,4 @@ This document tracks the three tasks in the Future Interns UI/UX Design handbook
 The three prototypes are front-end demonstrations. They do not connect to a production backend, send messages, create real appointments, persist CRM data, or schedule real reminders. Sample business names, contacts, prices, dates, ratings, pipeline metrics and availability are illustrative. Canva screens are editable visual layouts, not verified production systems or fully wired interactive prototypes.
 
 ## Submission readiness rule
-A task is ready to submit only after its required design deliverable is visually reviewed, the live link is checked in a browser, the repository naming requirement is met, and the official portal submission is completed.
+Task 1's screenshot-based visual review and user browser checks are complete. Remaining external gates are Canva reviewer-link access, confirmation of the repository naming requirement, and the official portal submission. Portal submission itself is intentionally left for the user.
