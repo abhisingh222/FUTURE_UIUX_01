@@ -9,7 +9,7 @@ This public repository contains the Future Interns UI/UX Design task work for th
 - [Canva website UI draft — edit](https://www.canva.com/d/7XdsBVL-1NScyLh) | [view](https://www.canva.com/d/Cr4buFpjXPVBNUO)
 - [Previous Figma file](https://www.figma.com/design/pftUOxZ0eThvlpzZTweT97)
 
-The Canva design now contains six pages: original homepage visual, desktop services/booking journey, desktop contact/estimate, mobile homepage, mobile services, and mobile contact/estimate. The editor pages are saved; final visual review and navigation/prototype linking remain outstanding.
+The Canva design contains six pages: homepage, desktop services/booking, desktop contact/estimate, mobile homepage, mobile services and mobile contact/estimate. Desktop/mobile screenshots supplied in chat were reviewed, including the Home, Services and Contact/Estimate views. The public Canva reviewer link and clickable navigation inside Canva have not been independently verified; the live website provides the interactive journey.
 
 ## Task 2 — Mobile App UI for Appointment Booking
 - [Open the mobile appointment-booking prototype](https://abhisingh222.github.io/FUTURE_UIUX_01/task-2/)
@@ -46,4 +46,4 @@ The internship handbook specifies the UI/UX repository naming pattern `FUTURE_UX
 - [QA evidence and prototype limitations](docs/qa-and-prototype-limitations.md)
 - [LinkedIn project update drafts](docs/linkedin-post-drafts.md)
 
-All three front-end task prototypes have been built and the user has confirmed the main flows during browser checks. Canva visual designs are editable and have been expanded beyond their initial drafts. Final visual inspection of every page, link/prototype wiring where supported, and official portal submission remain separate final checks. AI generation credits were exhausted while generating an additional multi-slide Task 3 presentation; no unlimited Canva quota is assumed.
+All three front-end task prototypes have been built and the user has confirmed the main flows during browser checks. Task 1 screenshot-based visual review is complete. Canva reviewer-link access is not independently verified, and Task 2/3 visual review remains separate. Official portal submission and confirmation of the repository naming requirement remain pending. AI generation credits were exhausted while generating an additional multi-slide Task 3 presentation; no unlimited Canva quota is assumed.
