@@ -34,7 +34,8 @@ This checklist records the current state of the Future Interns UI/UX work. Canva
 - [x] Task 1: user verified that the updated Canva reviewer link opens in an incognito/private tab without a Canva login.
 - [x] Task 2: visually review all eight Canva mobile screens from user-provided screenshots; confirm the sample address/contact disclosures; correct the selected date/time to Wednesday, 16 December 2026 at 10:30 AM across date/time, review and confirmation; clarify the demo-only confirmation wording.
 - [ ] Task 3: visually inspect all five Canva pages; confirm table readability, spacing and data hierarchy at presentation size.
-- [x] Task 2: user confirmed the Canva reviewer link opens.
+- [x] Task 2: user confirmed the previous Canva reviewer link opens.
+- [ ] Task 2: recheck the refreshed Canva view link in a signed-out/private browser session.
 - [ ] Check Task 3 Canva edit/view links open for a reviewer.
 - [ ] Canva clickable navigation is not independently verified; the live web prototype already provides the interactive flow. Only add Canva wiring if the editor supports it and the evaluator requires it.
 - [ ] Replace remaining Figma-only wording/links in documentation if Canva is accepted by the evaluator.
@@ -75,4 +76,4 @@ This checklist records the current state of the Future Interns UI/UX work. Canva
 The three prototypes are front-end demonstrations. They do not connect to a production backend, send messages, create real appointments, persist CRM data, or schedule real reminders. Sample business names, contacts, prices, dates, ratings, pipeline metrics and availability are illustrative. Canva screens are editable visual layouts, not verified production systems or fully wired interactive prototypes.
 
 ## Submission readiness rule
-Task 1's main website flow and updated Canva reviewer link have been checked by the user. The user also confirmed that the Task 2 Canva reviewer link opens. The Task 2 booking demo has been tested with sample details, and its contact-field checks are deployed. All eight Task 2 Canva screens have now been visually reviewed from screenshots, and the date/time and demo-confirmation copy corrections are saved. Before submission, confirm the repository naming rule with Future Interns and complete the official portal submission. The portal submission must be completed by the account holder.
+Task 1's main website flow and updated Canva reviewer link have been checked by the user. The user confirmed that the previous Task 2 Canva reviewer link opened. Canva returned a refreshed view link after the saved design edits; private-window access for that refreshed link still needs a final check. The Task 2 booking demo has been tested with sample details, and its contact-field checks are deployed. All eight Task 2 Canva screens have now been visually reviewed from screenshots, and the date/time and demo-confirmation copy corrections are saved. Before submission, recheck the refreshed Canva view link in a private browser, confirm the repository naming rule with Future Interns and complete the official portal submission. The portal submission must be completed by the account holder.
