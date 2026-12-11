@@ -1,7 +1,7 @@
-# Task 2 — Figma Design Specification
+# Task 2 — Mobile UI Design and Prototype Handoff
 ## NivaasCare Mobile App UI for Appointment Booking
 
-This document is the handoff blueprint for recreating the working Task 2 prototype as editable Figma frames and a clickable prototype.
+This document records the layout, copy and interactions used for the Task 2 mobile design. It can be used as a reference when reviewing or updating the Canva screens and the live web demo.
 
 ## 1. Design direction
 - Product: NivaasCare — home-service appointment booking.
@@ -26,9 +26,9 @@ This document is the handoff blueprint for recreating the working Task 2 prototy
 
 Typography: Inter (or a close sans-serif fallback). Use bold/extra-bold headings, medium body text, and compact labels. Suggested scale: H1 29/33 px, H2 21/26 px, body 15/22 px, labels 12/16 px, captions 11/15 px.
 
-## 3. Figma frame list
+## 3. Screen-by-screen design
 
-Create these editable frames in this order. Each frame should use the same app shell: status bar, NivaasCare header, content area and bottom navigation where applicable.
+The eight Canva screens follow this order. Each frame should use the same app shell: status bar, NivaasCare header, content area and bottom navigation where applicable.
 
 ### Frame 01 — Welcome
 - Brand header with green N mark and NivaasCare wordmark.
@@ -119,4 +119,4 @@ Prices, specialist names, ratings, dates, time slots and booking ID are sample d
 - [ ] All forward and back prototype links connected.
 - [ ] Selected, disabled and validation states represented.
 - [ ] Prototype tested from Welcome through Confirmation.
-- [ ] Figma share permission set appropriately for review.
+- [ ] Canva public view link opens for an external reviewer.
