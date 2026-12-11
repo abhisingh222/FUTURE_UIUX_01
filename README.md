@@ -14,9 +14,9 @@ The Canva file has six pages covering the homepage, services and estimate journe
 ## Task 2 — Mobile App UI for Appointment Booking
 - [Open the mobile appointment-booking prototype](https://abhisingh222.github.io/FUTURE_UIUX_01/task-2/)
 - [Task 2 case study and UX rationale](docs/task-2-case-study.md)
-- [Canva mobile app UI draft — edit](https://www.canva.com/d/rykPs8qJqBFFf3M) | [view](https://www.canva.com/d/FL72zqnQDv8kHpv)
+- [Canva mobile app UI draft — edit](https://www.canva.com/d/l24FEnXRQ3gVNiP) | [view](https://www.canva.com/d/Vt_6PjWz1_lVkbC)
 
-The Canva file has eight screens: welcome, service, specialist, date and time, address, review, contact details and confirmation. Names, ratings, prices, dates and contact details shown in the design are examples. The user tested the live prototype with sample information and confirmed that the booking flow works. The form checks the name and 10-digit mobile number, but this is still a front-end demo: it does not create a real appointment or send or store personal data.
+The Canva file has eight screens: welcome, service, specialist, date and time, address, review, contact details and confirmation. Names, ratings, prices, dates and contact details shown in the design are examples. The user tested the live prototype with sample information and confirmed that the booking flow works. All eight Canva screens were visually reviewed from screenshots; the date/time was aligned to Wednesday, 16 December 2026 at 10:30 AM across scheduling, review and confirmation, and the confirmation copy now clearly says “Demo request complete”. The form checks the name and 10-digit mobile number, but this is still a front-end demo: it does not create a real appointment or send or store personal data.
 
 ## Task 3 — CRM / Client Management Dashboard UI
 - [Open the responsive CRM dashboard prototype](https://abhisingh222.github.io/FUTURE_UIUX_01/task-3/)
@@ -46,4 +46,4 @@ The internship handbook specifies the UI/UX repository naming pattern `FUTURE_UX
 - [QA evidence and prototype limitations](docs/qa-and-prototype-limitations.md)
 - [LinkedIn project update drafts](docs/linkedin-post-drafts.md)
 
-The user has confirmed the main Task 1 and Task 2 website flows in a browser. Task 1's shared Canva view link and visible navigation were also checked by the user. Task 2's full booking demo was tested with sample details. The user confirmed that the Task 2 Canva reviewer link opens. A separate visual review of all eight Task 2 screens is still pending; Task 3 Canva pages also need visual review. The official portal submission and the repository naming requirement have not yet been confirmed. 
+The user has confirmed the main Task 1 and Task 2 website flows in a browser. Task 1's shared Canva view link and visible navigation were also checked by the user. Task 2's full booking demo was tested with sample details. The user confirmed that the Task 2 Canva reviewer link opens. The eight Task 2 Canva screens have been reviewed from screenshots and the date/time and demo-confirmation wording corrections have been saved. Task 3 Canva pages still need visual review. The official portal submission and the repository naming requirement have not yet been confirmed. 
