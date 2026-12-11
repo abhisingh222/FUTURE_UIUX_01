@@ -6,7 +6,7 @@ This repository brings together the NivaasCare website and booking-app work prep
 - [Live website](https://abhisingh222.github.io/FUTURE_UIUX_01/)
 - [Task 1 case study](docs/task-1-case-study.md)
 - [UX design rationale](docs/design-rationale.md)
-- [Canva website UI draft — edit](https://www.canva.com/d/7XdsBVL-1NScyLh) | [view](https://www.canva.com/d/Cr4buFpjXPVBNUO)
+- [Canva website UI draft — edit](https://www.canva.com/d/7XdsBVL-1NScyLh) | [view](https://canva.link/xtzj8f550v7avpk)
 - [Previous Figma file](https://www.figma.com/design/pftUOxZ0eThvlpzZTweT97)
 
 The Canva file has six pages covering the homepage, services and estimate journey on desktop and mobile. The Home, Services and Contact/Estimate screens were reviewed from the screenshots shared, and the public view link and visible navigation were confirmed by the user. The live site is the interactive version.
