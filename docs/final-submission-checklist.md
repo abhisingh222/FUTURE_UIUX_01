@@ -1,6 +1,6 @@
 # Final Internship Submission Checklist — UI/UX Design
 
-This checklist records the current state of the Future Interns UI/UX work. Canva is the design file used for the visual screens, and GitHub Pages hosts the interactive website and booking demos. Task 1's screenshots and public Canva view link were checked by the user. Official portal requirements still need confirmation.
+This checklist records the current state of the Future Interns UI/UX work. Canva is the design file used for the visual screens, and GitHub Pages hosts the interactive website and booking demos. Task 1's screenshots and updated public Canva reviewer link was checked by the user in an incognito/private tab. Official portal requirements still need confirmation.
 
 ## Task deliverables
 
@@ -16,7 +16,7 @@ This checklist records the current state of the Future Interns UI/UX work. Canva
 - Task 1 case study: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-1-case-study.md
 - Task 1 rationale: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/design-rationale.md
 - Task 1 Canva UI draft (edit): https://www.canva.com/d/7XdsBVL-1NScyLh
-- Task 1 Canva UI draft (view): https://www.canva.com/d/Cr4buFpjXPVBNUO
+- Task 1 Canva UI draft (view): https://canva.link/xtzj8f550v7avpk
 - Task 2 live prototype: https://abhisingh222.github.io/FUTURE_UIUX_01/task-2/
 - Task 2 case study: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-2-case-study.md
 - Task 2 design specification: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-2-figma-design-spec.md
@@ -31,7 +31,7 @@ This checklist records the current state of the Future Interns UI/UX work. Canva
 
 ### Design review
 - [x] Task 1: review the desktop/mobile screenshots supplied in chat for Home, Services and Contact/Estimate; overall layout accepted by the user. This is screenshot-based review, not an independent editor audit of every Canva page.
-- [x] Task 1: user verified that the public Canva view link opens.
+- [x] Task 1: user verified that the updated Canva reviewer link opens in an incognito/private tab without a Canva login.
 - [ ] Task 2: visually inspect all eight Canva mobile screens; confirm text fit, date consistency and address consistency; note that contact data is illustrative.
 - [ ] Task 3: visually inspect all five Canva pages; confirm table readability, spacing and data hierarchy at presentation size.
 - [ ] Check Task 2 and Task 3 Canva edit/view links open for a reviewer.
