@@ -7,7 +7,7 @@
 
 **Scope:** Homepage, service detail page, contact / lead-capture page, responsive desktop and mobile layouts, and UX rationale.
 
-**Canva visual design:** [Edit website UI](https://www.canva.com/d/7XdsBVL-1NScyLh) | [View design](https://www.canva.com/d/Cr4buFpjXPVBNUO). The committed Canva file contains six pages: original homepage visual, desktop services/booking journey, desktop contact/estimate, mobile homepage, mobile services, and mobile contact/estimate. The desktop/mobile screenshots supplied in chat covering Home, Services and Contact/Estimate were reviewed; the user accepted the design as-is. This is screenshot-based visual review. External reviewer access to the Canva view link and in-editor clickable navigation have not been independently verified.
+**Canva visual design:** [Edit website UI](https://www.canva.com/d/7XdsBVL-1NScyLh) | [View design](https://www.canva.com/d/Cr4buFpjXPVBNUO). The Canva file contains six pages: homepage, desktop services and estimate screens, and mobile versions of the homepage, services and estimate screens. The user reviewed the shared Home, Services and Contact/Estimate screenshots and confirmed that the public view link opens. The live website carries the interactive journey; Canva editor interactions are not being presented as a separate tested prototype.
 
 **Previous Figma file:** [NivaasCare — Figma](https://www.figma.com/design/pftUOxZ0eThvlpzZTweT97)
 
@@ -16,7 +16,7 @@
 **Live preview:** [GitHub Pages website](https://abhisingh222.github.io/FUTURE_UIUX_01/)
 
 ## Problem statement
-People looking for home-service support need to quickly understand what services are offered, what each service covers, whether the provider serves their locality, and how to request an estimate. Vague service descriptions and unclear next steps create friction and can cause visitors to leave before enquiring.
+Someone arranging a home clean should be able to see what is available, understand what is included and ask for an estimate without hunting through several pages. If the service details or next step are unclear, it is harder to decide whether to enquire.
 
 ## UX goals
 1. Communicate the service and its value immediately.
@@ -30,7 +30,7 @@ People looking for home-service support need to quickly understand what services
 - People preparing for a seasonal refresh or move-in.
 - Visitors who know the room or area they need help with but are unsure which service to choose.
 
-These are design assumptions for the concept, not findings from user research.
+These audience examples are assumptions used to guide the design. They have not been validated through formal user research.
 
 ## Information architecture and flow
 1. **Home:** value proposition → service overview → process explanation → estimate CTA.
@@ -68,7 +68,7 @@ These are proposed measures, not observed results:
 
 ## Prototype limitations and launch requirements
 - NivaasCare, its contact details, service area and operational statements are sample concept content and must be replaced with verified business information.
-- The enquiry form is front-end only. It validates fields and displays an explanatory demo state; it does not transmit or store enquiries.
+- The enquiry form is a browser demo. It checks the fields and shows a message, but it does not send or save an enquiry.
 - Before production, connect a secure form endpoint, publish a privacy notice, verify service coverage and scope, and test the booking process with real users.
 
 ## Validation checklist
@@ -80,10 +80,10 @@ These are proposed measures, not observed results:
 - [x] User confirmed the main web navigation and contact/estimate path in browser checks.
 - [x] Canva six-page website design created and committed, including desktop and mobile services/contact screens.
 - [x] Review the desktop/mobile screenshots supplied in chat for Home, Services and Contact/Estimate; user accepted the design as-is.
-- [ ] Independently verify the public Canva view link opens for an external reviewer; in-editor click wiring is not verified.
+- [x] User confirmed that the public Canva view link opens. Canva editor click wiring is not being claimed as independently tested.
 - [ ] Official Task Submission Portal submission.
 
 ## Official internship submission requirements
 The selection email instructs the intern to create the public repository **FUTURE_UIUX_01**, upload design files/prototypes/resources, and submit the repository link through the official task submission form. It also requires sharing the offer letter on LinkedIn, tagging Future Interns and using **#futureinterns**. The handbook says all completed tasks must be submitted only through the official Task Submission Portal using the CIN ID. It separately specifies the UI/UX repository naming pattern **FUTURE_UX_TaskNumber**. Because the selection email explicitly names FUTURE_UIUX_01, confirm the conflict in the portal instructions before changing the repository name.
 
-**Current handoff:** The public repository, responsive web prototype and GitHub Pages deployment are in place. The six-page Canva design has received screenshot-based desktop/mobile review and was accepted by the user. External reviewer-link access and official portal submission remain unverified.
+**Current handoff:** The public repository and responsive website are available. The user reviewed the six-page Canva design and confirmed that its public view link opens. The official portal submission is still pending.
