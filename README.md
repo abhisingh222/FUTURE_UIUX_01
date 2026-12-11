@@ -1,6 +1,6 @@
 # FUTURE_UIUX_01 — NivaasCare UI/UX Projects
 
-This public repository contains the Future Interns UI/UX Design task work for the NivaasCare concept.
+This repository brings together the NivaasCare website and booking-app work prepared for the Future Interns UI/UX tasks. NivaasCare is a fictional Delhi NCR home-services idea created for the project.
 
 ## Task 1 — Local Service Business Website Redesign
 - [Live website](https://abhisingh222.github.io/FUTURE_UIUX_01/)
@@ -9,14 +9,14 @@ This public repository contains the Future Interns UI/UX Design task work for th
 - [Canva website UI draft — edit](https://www.canva.com/d/7XdsBVL-1NScyLh) | [view](https://www.canva.com/d/Cr4buFpjXPVBNUO)
 - [Previous Figma file](https://www.figma.com/design/pftUOxZ0eThvlpzZTweT97)
 
-The Canva design contains six pages: homepage, desktop services/booking, desktop contact/estimate, mobile homepage, mobile services and mobile contact/estimate. Desktop/mobile screenshots supplied in chat were reviewed, including the Home, Services and Contact/Estimate views. The user confirmed the public Canva reviewer link opens and that the visible pages and navigation/buttons work. The live website provides the interactive journey.
+The Canva file has six pages covering the homepage, services and estimate journey on desktop and mobile. The Home, Services and Contact/Estimate screens were reviewed from the screenshots shared, and the public view link and visible navigation were confirmed by the user. The live site is the interactive version.
 
 ## Task 2 — Mobile App UI for Appointment Booking
 - [Open the mobile appointment-booking prototype](https://abhisingh222.github.io/FUTURE_UIUX_01/task-2/)
 - [Task 2 case study and UX rationale](docs/task-2-case-study.md)
 - [Canva mobile app UI draft — edit](https://www.canva.com/d/rykPs8qJqBFFf3M) | [view](https://www.canva.com/d/FL72zqnQDv8kHpv)
 
-The Canva design now contains eight mobile screens: welcome, service selection, specialist selection, date/time, service address, booking review, contact details and request confirmation. The sample date is December 2026 and the sample address is in Noida, Delhi NCR. Contact details are illustrative only; the screen is a visual design, not a connected form. The user confirmed the web prototype reaches the final review step. The contact validation now requires a 2+ character alphabetic name and exactly 10 digits; GitHub Pages deployment for this fix succeeded on 4 Dec 2026. This remains a front-end demo: no real appointment is created and no personal data is transmitted or stored.
+The Canva file has eight screens: welcome, service, specialist, date and time, address, review, contact details and confirmation. Names, ratings, prices, dates and contact details shown in the design are examples. The user tested the live prototype with sample information and confirmed that the booking flow works. The form checks the name and 10-digit mobile number, but this is still a front-end demo: it does not create a real appointment or send or store personal data.
 
 ## Task 3 — CRM / Client Management Dashboard UI
 - [Open the responsive CRM dashboard prototype](https://abhisingh222.github.io/FUTURE_UIUX_01/task-3/)
@@ -46,4 +46,4 @@ The internship handbook specifies the UI/UX repository naming pattern `FUTURE_UX
 - [QA evidence and prototype limitations](docs/qa-and-prototype-limitations.md)
 - [LinkedIn project update drafts](docs/linkedin-post-drafts.md)
 
-All three front-end task prototypes have been built and the user has confirmed the main flows during browser checks. Task 1 screenshot-based visual review, public reviewer-link access and navigation/buttons were confirmed by the user. Task 2 full booking flow was user-tested through review; contact-validation code fix has deployed. Task 2/3 Canva visual review remains separate. Official portal submission and confirmation of the repository naming requirement remain pending. AI generation credits were exhausted while generating an additional multi-slide Task 3 presentation; no unlimited Canva quota is assumed.
+The user has confirmed the main Task 1 and Task 2 website flows in a browser. Task 1's shared Canva view link and visible navigation were also checked by the user. Task 2's full booking demo was tested with sample details. The Task 2 and Task 3 Canva pages still need a separate visual review. The official portal submission and the repository naming requirement have not yet been confirmed. 
