@@ -14,7 +14,7 @@ The Canva file has six pages covering the homepage, services and estimate journe
 ## Task 2 — Mobile App UI for Appointment Booking
 - [Open the mobile appointment-booking prototype](https://abhisingh222.github.io/FUTURE_UIUX_01/task-2/)
 - [Task 2 case study and UX rationale](docs/task-2-case-study.md)
-- [Canva mobile app UI draft — edit](https://www.canva.com/d/l24FEnXRQ3gVNiP) | [view](https://www.canva.com/d/Vt_6PjWz1_lVkbC)
+- [Canva mobile app UI draft — edit](https://www.canva.com/d/IiK569DgrYIoA0t) | [view](https://www.canva.com/d/gBCcZxwwjeoT3er)
 
 The Canva file has eight screens: welcome, service, specialist, date and time, address, review, contact details and confirmation. Names, ratings, prices, dates and contact details shown in the design are examples. The user tested the live prototype with sample information and confirmed that the booking flow works. All eight Canva screens were visually reviewed from screenshots; the date/time was aligned to Wednesday, 16 December 2026 at 10:30 AM across scheduling, review and confirmation, and the confirmation copy now clearly says “Demo request complete”. The form checks the name and 10-digit mobile number, but this is still a front-end demo: it does not create a real appointment or send or store personal data.
 
