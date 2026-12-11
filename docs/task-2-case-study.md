@@ -1,13 +1,13 @@
 # Task 2 — NivaasCare Appointment Booking App
 
 ## Overview
-A mobile-first appointment-booking experience for NivaasCare, the fictional home-services brand established in Task 1. The app prototype turns the website's enquiry-led journey into a structured booking flow.
+This mobile booking concept follows the NivaasCare website from Task 1. It gives someone a simple way to choose a service, pick a time and check the details before reaching the demo confirmation screen.
 
 ## Problem
-A customer looking for home help needs to understand service options, identify a suitable specialist, choose a convenient slot, and know what happens after booking. A long generic enquiry form makes those decisions feel uncertain.
+When arranging help at home, people need to compare the available services, choose a time that suits them and know what information they will be asked for. A single long form can make those steps harder to follow.
 
 ## Target user
-Busy homeowners and renters who want to arrange a home service from a phone with minimal effort. This is a design assumption for the concept, not research-backed demographic data.
+People arranging a home service from their phone. This is the audience assumed for the concept; it has not been confirmed through user research.
 
 ## Primary user flow
 1. **Welcome:** explain the benefit and let users explore without forcing account creation.
@@ -23,7 +23,7 @@ Busy homeowners and renters who want to arrange a home service from a phone with
 - **Guest-first entry:** avoids an unnecessary sign-up barrier before the user understands the service.
 - **Progress indicator:** communicates how much work remains and keeps the task focused.
 - **Service cards:** make options scannable and show indicative starting prices and duration.
-- **Specialist preview:** adds a human trust cue before commitment.
+- **Specialist preview:** lets the user see the example specialist profile before continuing.
 - **Date and time separation:** reduces cognitive load by handling one scheduling decision at a time.
 - **Unavailable slot state:** demonstrates that booked times cannot be selected.
 - **Review before confirmation:** makes service, specialist, date, time and address visible together.
@@ -60,4 +60,4 @@ Open `task-2/index.html` in a browser. The functional prototype consolidates the
 - Cancellation and no-show rates after a real backend is connected.
 
 ## Limitations
-This is a concept prototype using sample services, sample prices, sample specialist profiles and illustrative availability. No real customer, provider or appointment data is used. The contact and confirmation Canva screens are visual layouts only; no data is transmitted. Usability testing with target users and operational validation are still required.
+This is a concept prototype using sample services, sample prices, sample specialist profiles and illustrative availability. No real customer, provider or appointment data is used. The contact and confirmation screens are examples only; the prototype does not send or save the details entered. Usability testing with target users and operational validation are still required.
