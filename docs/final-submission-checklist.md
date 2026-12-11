@@ -20,8 +20,8 @@ This checklist records the current state of the Future Interns UI/UX work. Canva
 - Task 2 live prototype: https://abhisingh222.github.io/FUTURE_UIUX_01/task-2/
 - Task 2 case study: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-2-case-study.md
 - Task 2 design specification: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-2-figma-design-spec.md
-- Task 2 Canva UI (edit): https://www.canva.com/d/l24FEnXRQ3gVNiP
-- Task 2 Canva UI (view): https://www.canva.com/d/Vt_6PjWz1_lVkbC
+- Task 2 Canva UI (edit): https://www.canva.com/d/IiK569DgrYIoA0t
+- Task 2 Canva UI (view): https://www.canva.com/d/gBCcZxwwjeoT3er
 - Task 3 live prototype: https://abhisingh222.github.io/FUTURE_UIUX_01/task-3/
 - Task 3 case study: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-3-case-study.md
 - Task 3 Canva UI (edit): https://www.canva.com/d/aUbahMdKA_YKehp
