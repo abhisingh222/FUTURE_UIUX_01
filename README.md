@@ -46,4 +46,4 @@ The internship handbook specifies the UI/UX repository naming pattern `FUTURE_UX
 - [QA evidence and prototype limitations](docs/qa-and-prototype-limitations.md)
 - [LinkedIn project update drafts](docs/linkedin-post-drafts.md)
 
-The user has confirmed the main Task 1 and Task 2 website flows in a browser. Task 1's shared Canva view link and visible navigation were also checked by the user. Task 2's full booking demo was tested with sample details. The Task 2 and Task 3 Canva pages still need a separate visual review. The official portal submission and the repository naming requirement have not yet been confirmed. 
+The user has confirmed the main Task 1 and Task 2 website flows in a browser. Task 1's shared Canva view link and visible navigation were also checked by the user. Task 2's full booking demo was tested with sample details. The user confirmed that the Task 2 Canva reviewer link opens. A separate visual review of all eight Task 2 screens is still pending; Task 3 Canva pages also need visual review. The official portal submission and the repository naming requirement have not yet been confirmed. 
