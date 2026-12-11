@@ -7,7 +7,7 @@ This checklist records the current state of the Future Interns UI/UX work. Canva
 | Task | Required deliverable | Current artifact | Status |
 |---|---|---|---|
 | 1 — Local Service Business Website Redesign | Homepage, service page, contact/lead page, rationale | Live responsive website, source, case study, rationale, six-page Canva design covering desktop and mobile home, services and estimate flows | Web prototype manually checked by user; desktop/mobile screenshot review, public reviewer-link access and Canva navigation/buttons confirmed by user |
-| 2 — Mobile App UI for Appointment Booking | Onboarding, service/specialist, date/time, address, confirmation, rationale | Live interactive booking prototype, case study, Canva eight-screen mobile UI | User tested the booking flow with sample details; name and 10-digit phone checks are in the live demo; Canva screen-by-screen visual review is still pending |
+| 2 — Mobile App UI for Appointment Booking | Onboarding, service/specialist, date/time, address, confirmation, rationale | Live interactive booking prototype, case study, Canva eight-screen mobile UI | User tested the booking flow with sample details; name and 10-digit phone checks are in the live demo; all eight Canva screens were reviewed from user-provided screenshots and the date/time and demo-confirmation copy were corrected |
 | 3 — CRM / Client Management Dashboard UI | Overview, lead pipeline, client list, task/follow-up screens, rationale | Responsive CRM prototype, case study, five-page Canva dashboard design | Main web flow user-tested; Canva covers overview, leads, clients, tasks and workflow summary |
 
 ## Links
@@ -20,8 +20,8 @@ This checklist records the current state of the Future Interns UI/UX work. Canva
 - Task 2 live prototype: https://abhisingh222.github.io/FUTURE_UIUX_01/task-2/
 - Task 2 case study: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-2-case-study.md
 - Task 2 design specification: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-2-figma-design-spec.md
-- Task 2 Canva UI (edit): https://www.canva.com/d/rykPs8qJqBFFf3M
-- Task 2 Canva UI (view): https://www.canva.com/d/FL72zqnQDv8kHpv
+- Task 2 Canva UI (edit): https://www.canva.com/d/l24FEnXRQ3gVNiP
+- Task 2 Canva UI (view): https://www.canva.com/d/Vt_6PjWz1_lVkbC
 - Task 3 live prototype: https://abhisingh222.github.io/FUTURE_UIUX_01/task-3/
 - Task 3 case study: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-3-case-study.md
 - Task 3 Canva UI (edit): https://www.canva.com/d/aUbahMdKA_YKehp
@@ -32,7 +32,7 @@ This checklist records the current state of the Future Interns UI/UX work. Canva
 ### Design review
 - [x] Task 1: review the desktop/mobile screenshots supplied in chat for Home, Services and Contact/Estimate; overall layout accepted by the user. This is screenshot-based review, not an independent editor audit of every Canva page.
 - [x] Task 1: user verified that the updated Canva reviewer link opens in an incognito/private tab without a Canva login.
-- [ ] Task 2: visually inspect all eight Canva mobile screens; confirm text fit, date consistency and address consistency; note that contact data is illustrative.
+- [x] Task 2: visually review all eight Canva mobile screens from user-provided screenshots; confirm the sample address/contact disclosures; correct the selected date/time to Wednesday, 16 December 2026 at 10:30 AM across date/time, review and confirmation; clarify the demo-only confirmation wording.
 - [ ] Task 3: visually inspect all five Canva pages; confirm table readability, spacing and data hierarchy at presentation size.
 - [x] Task 2: user confirmed the Canva reviewer link opens.
 - [ ] Check Task 3 Canva edit/view links open for a reviewer.
@@ -75,4 +75,4 @@ This checklist records the current state of the Future Interns UI/UX work. Canva
 The three prototypes are front-end demonstrations. They do not connect to a production backend, send messages, create real appointments, persist CRM data, or schedule real reminders. Sample business names, contacts, prices, dates, ratings, pipeline metrics and availability are illustrative. Canva screens are editable visual layouts, not verified production systems or fully wired interactive prototypes.
 
 ## Submission readiness rule
-Task 1's main website flow and updated Canva reviewer link have been checked by the user. The user also confirmed that the Task 2 Canva reviewer link opens. The Task 2 booking demo has been tested with sample details, and its contact-field checks are deployed. Before submission, the remaining work is to review the Task 2 Canva screens, confirm the repository naming rule with Future Interns and complete the official portal submission. The portal submission must be completed by the account holder.
+Task 1's main website flow and updated Canva reviewer link have been checked by the user. The user also confirmed that the Task 2 Canva reviewer link opens. The Task 2 booking demo has been tested with sample details, and its contact-field checks are deployed. All eight Task 2 Canva screens have now been visually reviewed from screenshots, and the date/time and demo-confirmation copy corrections are saved. Before submission, confirm the repository naming rule with Future Interns and complete the official portal submission. The portal submission must be completed by the account holder.
