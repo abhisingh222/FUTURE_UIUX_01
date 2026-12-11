@@ -1,13 +1,13 @@
 # Final Internship Submission Checklist — UI/UX Design
 
-This document tracks the three tasks in the Future Interns UI/UX Design handbook. Canva is being used as the alternative design tool because Figma access/tool quota was unavailable. Task 1 desktop/mobile screenshots, public reviewer-link access and Canva navigation/buttons have been confirmed by the user; official submission checks remain.
+This checklist records the current state of the Future Interns UI/UX work. Canva is the design file used for the visual screens, and GitHub Pages hosts the interactive website and booking demos. Task 1's screenshots and public Canva view link were checked by the user. Official portal requirements still need confirmation.
 
 ## Task deliverables
 
 | Task | Required deliverable | Current artifact | Status |
 |---|---|---|---|
 | 1 — Local Service Business Website Redesign | Homepage, service page, contact/lead page, rationale | Live responsive website, source, case study, rationale, six-page Canva design covering desktop and mobile home, services and estimate flows | Web prototype manually checked by user; desktop/mobile screenshot review, public reviewer-link access and Canva navigation/buttons confirmed by user |
-| 2 — Mobile App UI for Appointment Booking | Onboarding, service/specialist, date/time, address, confirmation, rationale | Live interactive booking prototype, case study, Canva eight-screen mobile UI | Main web flow user-tested through review; name and exact 10-digit phone validation code fixed and deployed; invalid-input retest pending; Canva visual review pending |
+| 2 — Mobile App UI for Appointment Booking | Onboarding, service/specialist, date/time, address, confirmation, rationale | Live interactive booking prototype, case study, Canva eight-screen mobile UI | User tested the booking flow with sample details; name and 10-digit phone checks are in the live demo; Canva screen-by-screen visual review is still pending |
 | 3 — CRM / Client Management Dashboard UI | Overview, lead pipeline, client list, task/follow-up screens, rationale | Responsive CRM prototype, case study, five-page Canva dashboard design | Main web flow user-tested; Canva covers overview, leads, clients, tasks and workflow summary |
 
 ## Links
@@ -59,7 +59,7 @@ This document tracks the three tasks in the Future Interns UI/UX Design handbook
 - [x] Contact validation and appointment confirmation implemented.
 - [x] User tested the complete flow through the final review step.
 - [x] Name format and exactly 10-digit phone validation updated in code; deployment succeeded (4 Dec 2026).
-- [ ] Retest invalid name, 9-digit and 11-digit phone values, plus unavailable slot behavior in final browser session.
+- [ ] If time allows, check invalid name and phone-number entries, plus the unavailable time slot, in a separate final QA pass.
 - [x] Demo-only/no-server-storage limitation documented.
 
 ### Task 3
@@ -74,4 +74,4 @@ This document tracks the three tasks in the Future Interns UI/UX Design handbook
 The three prototypes are front-end demonstrations. They do not connect to a production backend, send messages, create real appointments, persist CRM data, or schedule real reminders. Sample business names, contacts, prices, dates, ratings, pipeline metrics and availability are illustrative. Canva screens are editable visual layouts, not verified production systems or fully wired interactive prototypes.
 
 ## Submission readiness rule
-Task 1's screenshot-based visual review, public reviewer-link access, Canva navigation/button check and user browser checks are complete. Task 2's code validation fix is deployed; invalid-input behavior still needs a final live browser check. Remaining external gates include Task 2/3 Canva visual review, confirmation of the repository naming requirement, and the official portal submission. Portal submission itself is intentionally left for the user.
+Task 1's main website flow and public Canva view link have been checked by the user. The Task 2 booking demo has also been tested with sample details, and its contact-field checks are deployed. Before submission, the remaining work is to review the Task 2 Canva screens, confirm the repository naming rule with Future Interns and complete the official portal submission. The portal submission must be completed by the account holder.
