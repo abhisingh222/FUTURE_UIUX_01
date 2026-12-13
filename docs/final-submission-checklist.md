@@ -41,6 +41,7 @@ This checklist records the current state of the Future Interns UI/UX work. Canva
 - [ ] Replace remaining Figma-only wording/links in documentation if Canva is accepted by the evaluator.
 
 ### Account / portal actions
+- [ ] Publish the Task 1 and Task 2 LinkedIn posts from the connected personal profile; add genuine project screenshots and select the official Future Interns organization mention. Drafts are prepared in `docs/linkedin-post-drafts.md`; posts are not yet published. Save both public post URLs here and in the portal.
 - [ ] Confirm the official portal's per-task repository naming requirement. The handbook specifies `FUTURE_UX_TaskNumber` (for example, `FUTURE_UX_02`); the selection email previously referenced `FUTURE_UIUX_01`. Do not rename or split repositories until the portal instructions are checked.
 - [ ] Confirm portal availability and submit each required task through the official portal using candidate credentials. Never publish candidate IDs or private offer-letter details in a public repository.
 - [ ] Confirm each repository is public and accessible to reviewers.
