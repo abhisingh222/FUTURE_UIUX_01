@@ -18,7 +18,7 @@ I also built a front-end website prototype to demonstrate the experience.
 
 Live website: https://abhisingh222.github.io/FUTURE_UIUX_01/
 Case study: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-1-case-study.md
-Canva design: https://canva.link/xtzj8f550v7avpk
+Canva design: https://canva.link/1az33375mmi6cz7
 
 This project helped me practice responsive UI design, information architecture and designing a clearer enquiry journey.
 
@@ -39,7 +39,7 @@ I built an interactive front-end prototype to demonstrate these steps. It is a c
 
 Interactive prototype: https://abhisingh222.github.io/FUTURE_UIUX_01/task-2/
 Case study: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-2-case-study.md
-Canva design: https://www.canva.com/d/gBCcZxwwjeoT3er
+Canva design: https://canva.link/xtzj8f550v7avpk
 
 This project helped me explore mobile-first interaction design, form validation and a step-by-step booking journey.
 
