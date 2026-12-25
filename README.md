@@ -32,7 +32,7 @@ This task is a CRM concept for a small creative agency. It brings leads, client 
 
 - [Open the live prototype](https://abhisingh222.github.io/FUTURE_UIUX_01/task-3/)
 - [Read the Task 3 case study](docs/task-3-case-study.md)
-- [View the Canva design](https://www.canva.com/d/vh7YjFL-7_hQiud)
+- [View the Canva design](https://canva.link/7s83t3c7lj9b348)
 - [Open the Canva edit link](https://www.canva.com/design/DAHcsSqiqcA/6AzOvXVgimFpiVV2At40nw/edit)
 
 The Canva file has five pages: a dashboard overview, leads and pipeline, clients and accounts, and tasks and follow-ups, with a cover/summary page. The Canva screens are visual designs; the GitHub Pages version is a separate interactive demo.
@@ -53,4 +53,4 @@ These are front-end demonstrations. They are not connected to a backend, payment
 
 ## Before submitting
 
-The repository is public. The Task 1 and Task 2 Canva view links were checked by the user in a private browser window. The Task 3 Canva link has now been added. See the [submission checklist](docs/final-submission-checklist.md) for the remaining publishing and portal steps.
+The repository is public. The Task 1 and Task 2 Canva view links were checked by the user in a private browser window. The Task 3 Canva link has been added. The Task 3 public view link has not yet been independently checked in a private browser window. See the [submission checklist](docs/final-submission-checklist.md) for the remaining publishing and portal steps.
