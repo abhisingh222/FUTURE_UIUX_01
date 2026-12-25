@@ -1,89 +1,42 @@
-# NivaasCare — Task 1 Case Study
+# Task 1 — NivaasCare home-services website
 
-## Project overview
-**Brief:** Redesign a local service business website with a strong focus on lead generation and conversion optimization.
+## About the project
 
-**Concept:** NivaasCare is a fictional home-services concept for Delhi NCR. The proposed website helps visitors understand available services and request an estimate.
+For this task, I created NivaasCare, a fictional home-cleaning service concept for Delhi NCR. The goal was to make the website easy to browse and give visitors a clear way to ask for an estimate.
 
-**Scope:** Homepage, service detail page, contact / lead-capture page, responsive desktop and mobile layouts, and UX rationale.
+- [Live website](https://abhisingh222.github.io/FUTURE_UIUX_01/)
+- [Canva design](https://canva.link/1az33375mmi6cz7)
+- [Canva edit link](https://www.canva.com/d/7XdsBVL-1NScyLh)
+- [GitHub repository](https://github.com/abhisingh222/FUTURE_UIUX_01)
 
-**Canva visual design:** [Edit website UI](https://www.canva.com/d/7XdsBVL-1NScyLh) | [View design](https://canva.link/1az33375mmi6cz7). The Canva file contains six pages: homepage, desktop services and estimate screens, and mobile versions of the homepage, services and estimate screens. The user reviewed the shared Home, Services and Contact/Estimate screenshots and confirmed that the public view link opens. The live website carries the interactive journey; Canva editor interactions are not being presented as a separate tested prototype.
+## The problem I focused on
 
-**Previous Figma file:** [NivaasCare — Figma](https://www.figma.com/design/pftUOxZ0eThvlpzZTweT97)
+When someone is looking for home cleaning, they should be able to understand the available services and what to do next. I wanted to avoid making visitors search through several pages just to find the enquiry form.
 
-**Prototype / repository:** [FUTURE_UIUX_01 on GitHub](https://github.com/abhisingh222/FUTURE_UIUX_01)
+## Main pages
 
-**Live preview:** [GitHub Pages website](https://abhisingh222.github.io/FUTURE_UIUX_01/)
+1. **Home:** introduces the service and links to the main actions.
+2. **Services:** explains deep cleaning, kitchen care and bathroom care.
+3. **Request an estimate:** collects the visitor's basic details and the service they are interested in.
 
-## Problem statement
-Someone arranging a home clean should be able to see what is available, understand what is included and ask for an estimate without hunting through several pages. If the service details or next step are unclear, it is harder to decide whether to enquire.
+The Canva file has six visual pages covering desktop and mobile versions of the home, services and estimate screens.
 
-## UX goals
-1. Communicate the service and its value immediately.
-2. Make the core service categories easy to compare and explore.
-3. Place a clear estimate-request action at key decision points.
-4. Collect only the details needed to follow up on an enquiry.
-5. Keep the experience readable and usable on smaller screens.
+## Design choices
 
-## Primary audience and needs
-- Busy households comparing local home-service options.
-- People preparing for a seasonal refresh or move-in.
-- Visitors who know the room or area they need help with but are unsure which service to choose.
+- I used a green and warm-neutral colour palette throughout the pages.
+- The main estimate action appears in the navigation and at useful points on the homepage.
+- Each service has its own section so visitors can read about it before making an enquiry.
+- Service links can open the estimate form with that service already selected.
+- The mobile layout stacks the content and uses a collapsible navigation menu.
 
-These audience examples are assumptions used to guide the design. They have not been validated through formal user research.
+## What I checked
 
-## Information architecture and flow
-1. **Home:** value proposition → service overview → process explanation → estimate CTA.
-2. **Services:** service scope and use cases → service-specific enquiry link.
-3. **Contact:** selected service (when arriving from a service link) → contact and locality details → enquiry confirmation state.
+I checked the main navigation and the path from the homepage to the services and estimate pages. The user also confirmed that the public Canva view link opens in a private browser window.
 
-## Conversion decisions
-- **Single primary action:** “Get an estimate” is repeated in the navigation, hero and closing CTA.
-- **Progressive detail:** the homepage gives a short overview; the service page provides more context before the visitor commits.
-- **Contextual enquiry:** service links pass the selected service into the contact page, reducing repeated decisions.
-- **Low-friction form:** name, phone, email, service and locality are required; the message field is optional.
-- **Trust through clarity:** the interface explains scope confirmation and next steps rather than fabricating reviews, ratings or certifications.
+## What still needs a real service behind it
 
-## Visual and responsive system
-- Forest-green and warm-neutral palette communicates calm, care and reliability.
-- Manrope headings and DM Sans body text establish a clear hierarchy.
-- Repeated spacing, card and CTA treatments make the pages feel like one system.
-- Desktop layouts use wider two-column compositions; mobile layouts stack content and collapse navigation.
-- Interactive controls include visible keyboard focus and reduced-motion support.
+The website is a front-end demo. The enquiry form validates the fields and shows a message, but it does not send or store the information. NivaasCare, its contact details and its service area are fictional examples. A real version would need verified business information, a secure form endpoint and a privacy notice.
 
-## Accessibility considerations
-- Semantic landmarks and headings support navigation.
-- Form controls have visible labels and native validation.
-- Focus-visible styling supports keyboard users.
-- Mobile navigation exposes its expanded state.
-- Reduced-motion preferences are respected.
+## What I learned
 
-## Success metrics to validate
-These are proposed measures, not observed results:
-- Homepage hero CTA click-through rate.
-- Service-card to contact-page click-through rate.
-- Form start-to-completion rate.
-- Field-level abandonment and validation error rate.
-- Mobile vs desktop enquiry completion.
-
-## Prototype limitations and launch requirements
-- NivaasCare, its contact details, service area and operational statements are sample concept content and must be replaced with verified business information.
-- The enquiry form is a browser demo. It checks the fields and shows a message, but it does not send or save an enquiry.
-- Before production, connect a secure form endpoint, publish a privacy notice, verify service coverage and scope, and test the booking process with real users.
-
-## Validation checklist
-- [x] Homepage, service page and contact / lead page exist in the live web prototype.
-- [x] Service-specific links lead to the contact form with the selected service prefilled.
-- [x] Required fields and native form validation are present.
-- [x] Mobile navigation and responsive layouts are implemented.
-- [x] UX rationale and project documentation are included.
-- [x] User confirmed the main web navigation and contact/estimate path in browser checks.
-- [x] Canva six-page website design created and committed, including desktop and mobile services/contact screens.
-- [x] Review the desktop/mobile screenshots supplied in chat for Home, Services and Contact/Estimate; user accepted the design as-is.
-- [x] User confirmed that the public Canva view link opens. Canva editor click wiring is not being claimed as independently tested.
-- [ ] Official Task Submission Portal submission.
-
-## Official internship submission requirements
-The selection email instructs the intern to create the public repository **FUTURE_UIUX_01**, upload design files/prototypes/resources, and submit the repository link through the official task submission form. It also requires sharing the offer letter on LinkedIn, tagging Future Interns and using **#futureinterns**. The handbook says all completed tasks must be submitted only through the official Task Submission Portal using the CIN ID. It separately specifies the UI/UX repository naming pattern **FUTURE_UX_TaskNumber**. Because the selection email explicitly names FUTURE_UIUX_01, confirm the conflict in the portal instructions before changing the repository name.
-
-**Current handoff:** The public repository and responsive website are available. The user reviewed the six-page Canva design and confirmed that its public view link opens. The official portal submission is still pending.
+This task gave me practice with page structure, responsive layouts, service discovery and placing calls to action where they are useful. If I continued the project, I would test the form with a few users and see whether the service information is clear enough.
