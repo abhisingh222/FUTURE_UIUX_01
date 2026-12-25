@@ -7,7 +7,7 @@ For Task 2, I designed a mobile booking experience for the NivaasCare home-servi
 - [Open the interactive demo](https://abhisingh222.github.io/FUTURE_UIUX_01/task-2/)
 - [View the eight-screen Canva design](https://canva.link/xtzj8f550v7avpk)
 - [Open the Canva edit link](https://www.canva.com/d/IiK569DgrYIoA0t)
-- [Read the design notes](task-2-figma-design-spec.md)
+- [Read the design notes](task-2-design-notes.md)
 
 ## The flow
 
