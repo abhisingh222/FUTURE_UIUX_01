@@ -46,7 +46,7 @@ This is a concept using sample data. It is not connected to a live CRM or remind
 
 Interactive demo: https://abhisingh222.github.io/FUTURE_UIUX_01/task-3/  
 Case study: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-3-case-study.md  
-Canva design: https://www.canva.com/d/vh7YjFL-7_hQiud
+Canva design: https://canva.link/7s83t3c7lj9b348
 
 This task gave me practice with dashboard layouts, data tables, status labels and responsive design.
 
