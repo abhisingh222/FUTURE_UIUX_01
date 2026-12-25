@@ -6,7 +6,7 @@ This repository brings together the NivaasCare website and booking-app work prep
 - [Live website](https://abhisingh222.github.io/FUTURE_UIUX_01/)
 - [Task 1 case study](docs/task-1-case-study.md)
 - [UX design rationale](docs/design-rationale.md)
-- [Canva website UI draft — edit](https://www.canva.com/d/7XdsBVL-1NScyLh) | [view](https://canva.link/xtzj8f550v7avpk)
+- [Canva website UI draft — edit](https://www.canva.com/d/7XdsBVL-1NScyLh) | [view](https://canva.link/1az33375mmi6cz7)
 - [Previous Figma file](https://www.figma.com/design/pftUOxZ0eThvlpzZTweT97)
 
 The Canva file has six pages covering the homepage, services and estimate journey on desktop and mobile. The Home, Services and Contact/Estimate screens were reviewed from the screenshots shared, and the public view link and visible navigation were confirmed by the user. The live site is the interactive version.
@@ -14,7 +14,7 @@ The Canva file has six pages covering the homepage, services and estimate journe
 ## Task 2 — Mobile App UI for Appointment Booking
 - [Open the mobile appointment-booking prototype](https://abhisingh222.github.io/FUTURE_UIUX_01/task-2/)
 - [Task 2 case study and UX rationale](docs/task-2-case-study.md)
-- [Canva mobile app UI draft — edit](https://www.canva.com/d/IiK569DgrYIoA0t) | [view](https://www.canva.com/d/gBCcZxwwjeoT3er)
+- [Canva mobile app UI draft — edit](https://www.canva.com/d/IiK569DgrYIoA0t) | [view](https://canva.link/xtzj8f550v7avpk)
 
 The Canva file has eight screens: welcome, service, specialist, date and time, address, review, contact details and confirmation. Names, ratings, prices, dates and contact details shown in the design are examples. The user tested the live prototype with sample information and confirmed that the booking flow works. All eight Canva screens were visually reviewed from screenshots; the date/time was aligned to Wednesday, 16 December 2026 at 10:30 AM across scheduling, review and confirmation, and the confirmation copy now clearly says “Demo request complete”. The form checks the name and 10-digit mobile number, but this is still a front-end demo: it does not create a real appointment or send or store personal data.
 
@@ -46,4 +46,4 @@ The internship handbook specifies the UI/UX repository naming pattern `FUTURE_UX
 - [QA evidence and prototype limitations](docs/qa-and-prototype-limitations.md)
 - [LinkedIn project update drafts](docs/linkedin-post-drafts.md)
 
-The user has confirmed the main Task 1 and Task 2 website flows in a browser. Task 1's shared Canva view link and visible navigation were also checked by the user. Task 2's full booking demo was tested with sample details. The user confirmed that the previous Task 2 Canva reviewer link opens. Canva returned a refreshed view link after the saved edits; private-window access for the refreshed link still needs a final check. The eight Task 2 Canva screens have been reviewed from screenshots and the date/time and demo-confirmation wording corrections have been saved. Task 3 Canva pages still need visual review. The refreshed Task 2 Canva view link still needs a private-window access check. The official portal submission and the repository naming requirement have not yet been confirmed. 
+The user has confirmed the main Task 1 and Task 2 website flows in a browser. On 25 December 2026, the user confirmed that both updated Task 1 and Task 2 Canva public view links open in an incognito/private browser session without requiring Canva login. The eight Task 2 Canva screens have been reviewed from screenshots and the date/time and demo-confirmation wording corrections have been saved. Task 3 Canva pages still need visual review. The refreshed Task 2 Canva view link still needs a private-window access check. The official portal submission and the repository naming requirement have not yet been confirmed. 
