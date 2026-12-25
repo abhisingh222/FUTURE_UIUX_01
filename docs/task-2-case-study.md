@@ -1,63 +1,42 @@
-# Task 2 — NivaasCare Appointment Booking App
+# Task 2 — NivaasCare appointment-booking app
 
-## Overview
-This mobile booking concept follows the NivaasCare website from Task 1. It gives someone a simple way to choose a service, pick a time and check the details before reaching the demo confirmation screen.
+## About the project
 
-## Problem
-When arranging help at home, people need to compare the available services, choose a time that suits them and know what information they will be asked for. A single long form can make those steps harder to follow.
+For Task 2, I designed a mobile booking experience for the NivaasCare home-services concept. The flow lets someone choose a service, select a time, add an address and review the details.
 
-## Target user
-People arranging a home service from their phone. This is the audience assumed for the concept; it has not been confirmed through user research.
+- [Open the interactive demo](https://abhisingh222.github.io/FUTURE_UIUX_01/task-2/)
+- [View the eight-screen Canva design](https://canva.link/xtzj8f550v7avpk)
+- [Open the Canva edit link](https://www.canva.com/d/IiK569DgrYIoA0t)
+- [Read the design notes](task-2-figma-design-spec.md)
 
-## Primary user flow
-1. **Welcome:** explain the benefit and let users explore without forcing account creation.
-2. **Service:** choose a service and review a recommended specialist with a rating and availability cue.
-3. **Specialist:** compare the selected professional and service details.
-4. **Schedule:** select a date and available time slot.
-5. **Address:** enter the Delhi NCR service location.
-6. **Review:** check service, specialist, date, time and address before proceeding.
-7. **Contact details:** enter name, Indian mobile number and optional email; the sample screen clearly identifies illustrative contact data.
-8. **Request confirmation:** show a confirmation-style receipt and repeat the sample appointment details.
+## The flow
 
-## UX decisions
-- **Guest-first entry:** avoids an unnecessary sign-up barrier before the user understands the service.
-- **Progress indicator:** communicates how much work remains and keeps the task focused.
-- **Service cards:** make options scannable and show indicative starting prices and duration.
-- **Specialist preview:** lets the user see the example specialist profile before continuing.
-- **Date and time separation:** reduces cognitive load by handling one scheduling decision at a time.
-- **Unavailable slot state:** demonstrates that booked times cannot be selected.
-- **Review before confirmation:** makes service, specialist, date, time and address visible together.
-- **Contact capture:** separates customer details from service selection and marks the email as optional.
-- **Confirmation receipt:** gives a clear final state and restates the selected details.
+The Canva design shows these eight screens:
 
-## Visual system
-- Brand: NivaasCare.
-- Primary: deep green for trust, actions and selected states.
-- Background: warm off-white with pale mint surfaces.
-- Typography: clean sans-serif with clear size and weight hierarchy.
-- Components: rounded service cards, selection chips, progress indicators, form fields and full-width primary actions.
-- Layout: mobile portrait screens designed around a narrow smartphone viewport.
+1. Welcome
+2. Choose a service
+3. Choose a specialist
+4. Pick a date and time
+5. Add a service address
+6. Review the request
+7. Add contact details
+8. Demo confirmation
 
-## Canva visual design
-[Edit the eight-screen mobile UI](https://www.canva.com/d/IiK569DgrYIoA0t) | [View design](https://canva.link/xtzj8f550v7avpk). The committed Canva design contains eight pages: welcome, service selection, specialist selection, date/time, service address, booking review, contact details and request confirmation. The selected sample date is **Wednesday, 16 December 2026 at 10:30 AM** and the sample service address is **Sector 62, Noida, Uttar Pradesh 201309**, consistent with the Delhi NCR concept. The contact number and email are fictional examples. The confirmation screen is labelled “Demo request complete” and is a visual demo state, not a real booking receipt. The date and time are consistent across the date/time, review and confirmation screens.
+The GitHub Pages prototype is a separate working demonstration of the same general journey. It includes selectable service and specialist cards, date and time selection, an address field, a review step and a demo confirmation screen. Some sample names and options differ between the visual design and the web demo, so they should be treated as examples rather than live service data.
 
-## Interaction prototype
-Open `task-2/index.html` in a browser. The functional prototype consolidates the journey into five mobile states: welcome, service and specialist selection, date/time/address, booking review/contact details, and confirmation. Service cards and specialist cards are selectable; dates are generated from the current day, one time slot is visibly unavailable, the address and contact fields are validated, and the review/confirmation repeat the chosen service, specialist, date, time and address. The UI is a front-end demonstration; it does not authenticate users, check a real calendar, process payment, notify a specialist, or create an actual appointment.
+## Design choices
 
-## Real-world considerations before launch
-- Connect availability to a live scheduling backend and prevent double-booking.
-- Verify specialist identity, service coverage and ratings.
-- Show cancellation, rescheduling, pricing and visit-duration policies before confirmation.
-- Protect phone/address data and obtain consent for notifications.
-- Add payment/deposit options only if the service business requires them.
-- Provide accessible labels, keyboard focus, sufficient contrast and screen-reader announcements for status changes.
+- I used a step-by-step flow instead of putting every question on one screen.
+- The review step gives the user a chance to check the details before continuing.
+- One time slot is disabled to show how an unavailable option could look.
+- The confirmation screen clearly says it is a demo and not a real appointment.
 
-## Success measures to test
-- Completion rate from service selection to confirmation.
-- Drop-off at date/time selection.
-- Time to complete a booking.
-- Slot-change and validation error rates.
-- Cancellation and no-show rates after a real backend is connected.
+## Testing and limitations
 
-## Limitations
-This is a concept prototype using sample services, sample prices, sample specialist profiles and illustrative availability. No real customer, provider or appointment data is used. The contact and confirmation screens are examples only; the prototype does not send or save the details entered. Usability testing with target users and operational validation are still required.
+The user tested the main booking flow with sample details. The prototype checks that the name looks valid and that the mobile number contains exactly 10 digits. It also requires a time and address before the user can continue.
+
+This is still a front-end demo. It does not check a real calendar, confirm a real specialist, take payment, send messages or create an appointment. Details entered in the form are not sent to or saved on a server. The dates and availability shown in the Canva screens are fixed examples; the live demo generates dates from the current day.
+
+## What I would improve next
+
+If I continued this project, I would make the sample content match across the Canva screens and web demo, test the flow on different phone sizes and connect it to a secure booking system only after the service details were verified.
