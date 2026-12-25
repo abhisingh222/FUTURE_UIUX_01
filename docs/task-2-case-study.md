@@ -11,7 +11,7 @@ For Task 2, I designed a mobile booking experience for the NivaasCare home-servi
 
 ## The flow
 
-The Canva design shows these eight screens:
+The Canva design shows these eight screens. The Welcome screen acts as the opening/onboarding step; this prototype does not include account login:
 
 1. Welcome
 2. Choose a service
