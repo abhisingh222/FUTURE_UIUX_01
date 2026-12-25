@@ -1,6 +1,6 @@
 # LinkedIn post drafts — Future Interns UI/UX
 
-These are drafts for the two projects. They have not been published yet. Before posting, add screenshots from the actual work and select the official Future Interns page from LinkedIn's mention list.
+These are drafts for the three projects. They have not been published yet. Before posting, add screenshots from the actual work and select the official Future Interns page from LinkedIn's mention list.
 
 ## Task 1 — NivaasCare website
 
@@ -35,6 +35,23 @@ This task gave me practice with mobile-first layouts, form validation and step-b
 
 Tag the official Future Interns page before publishing.  
 #MobileUX #UIDesign #InteractionDesign #FutureInterns
+
+## Task 3 — Northstar CRM dashboard
+
+For my third UI/UX task, I worked on a CRM dashboard concept called Northstar CRM for a small creative agency.
+
+The design brings lead tracking, client information and follow-up tasks into one workspace. I created screens for the dashboard overview, leads and pipeline, clients and accounts, and tasks and follow-ups. I also made a separate front-end demo with basic navigation, search, filters and sample task interactions.
+
+This is a concept using sample data. It is not connected to a live CRM or reminder service.
+
+Interactive demo: https://abhisingh222.github.io/FUTURE_UIUX_01/task-3/  
+Case study: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-3-case-study.md  
+Canva design: https://www.canva.com/d/vh7YjFL-7_hQiud
+
+This task gave me practice with dashboard layouts, data tables, status labels and responsive design.
+
+Tag the official Future Interns page before publishing.  
+#UIDesign #DashboardDesign #CRM #FutureInterns
 
 ## Before posting
 
