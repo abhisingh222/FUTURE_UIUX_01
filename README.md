@@ -22,7 +22,7 @@ For this task, I made a mobile booking concept that takes a user through service
 - [Read the Task 2 case study](docs/task-2-case-study.md)
 - [View the Canva design](https://canva.link/xtzj8f550v7avpk)
 - [Open the Canva edit link](https://www.canva.com/d/IiK569DgrYIoA0t)
-- [Read the design notes](docs/task-2-figma-design-spec.md)
+- [Read the design notes](docs/task-2-design-notes.md)
 
 The Canva design has eight mobile screens. The GitHub Pages version is a separate interactive demo. Both use sample content, and the booking demo does not create a real appointment or send/store personal details.
 
