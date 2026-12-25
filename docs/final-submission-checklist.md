@@ -15,7 +15,7 @@ This file tracks the three projects in this repository. The LinkedIn posts and o
 ## Task 3 — Northstar CRM dashboard
 - Live demo: https://abhisingh222.github.io/FUTURE_UIUX_01/task-3/
 - Case study: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-3-case-study.md
-- Canva view: https://www.canva.com/d/vh7YjFL-7_hQiud
+- Canva view: https://canva.link/7s83t3c7lj9b348
 
 ## Work recorded so far
 
@@ -33,7 +33,8 @@ This file tracks the three projects in this repository. The LinkedIn posts and o
 
 ## Still to do
 
-- [ ] Review the Task 3 Canva pages visually and check the public view link in a private browser window.
+- [x] Review the Task 3 Canva pages against the Task 3 brief.
+- [ ] Check the Task 3 public view link in a private browser window.
 - [ ] Publish the required LinkedIn post(s) and save each public URL, following the Task List Document.
 - [ ] Confirm the required repository naming format with Future Interns. The handbook and selection email previously showed different formats, so the repository has not been renamed.
 - [ ] Check the portal's exact required fields and submit the required links.
