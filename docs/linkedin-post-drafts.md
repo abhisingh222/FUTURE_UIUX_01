@@ -1,56 +1,45 @@
-# LinkedIn Project Update Drafts — Future Interns UI/UX
+# LinkedIn post drafts — Future Interns UI/UX
 
-These are ready-to-review drafts for Tasks 1 and 2. LinkedIn personal-profile connection is confirmed in Metricool on 13 December 2026. The posts have NOT been published. Before publishing, add genuine screenshots from the actual project and select the official Future Interns organization page in LinkedIn's mention picker (typing the name alone may not create a tag). Do not claim production functionality, real customers or real bookings.
+These are drafts for the two projects. They have not been published yet. Before posting, add screenshots from the actual work and select the official Future Interns page from LinkedIn's mention list.
 
-## Task 1 — NivaasCare home-services website
+## Task 1 — NivaasCare website
 
-I’ve been developing NivaasCare, a home-services website concept, as part of my UI/UX Design internship work with Future Interns.
+I worked on a home-services website concept called NivaasCare as part of my UI/UX internship tasks with Future Interns.
 
-For this project, I focused on making it easier for people to understand the services and move towards an enquiry.
+I focused on making the services easier to understand and keeping the estimate enquiry journey simple. The project includes a homepage, service details, a contact form and responsive layouts for desktop and mobile.
 
-A few areas I worked on:
-- A clear homepage and service discovery structure.
-- Service information and calls to action.
-- A contact/estimate enquiry journey.
-- Responsive layouts for desktop and mobile.
+I also made a front-end version to show how the pages and navigation work.
 
-I also built a front-end website prototype to demonstrate the experience.
-
-Live website: https://abhisingh222.github.io/FUTURE_UIUX_01/
-Case study: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-1-case-study.md
+Live website: https://abhisingh222.github.io/FUTURE_UIUX_01/  
+Case study: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-1-case-study.md  
 Canva design: https://canva.link/1az33375mmi6cz7
 
-This project helped me practice responsive UI design, information architecture and designing a clearer enquiry journey.
+This project helped me practise responsive design, page structure and clear calls to action.
 
-Tag: Future Interns (select the official organization page in LinkedIn)
+Tag the official Future Interns page before publishing.  
 #UIUX #WebDesign #ResponsiveDesign #FutureInterns
 
-## Task 2 — NivaasCare appointment-booking experience
+## Task 2 — NivaasCare booking app
 
-For my Future Interns UI/UX Design internship work, I designed and prototyped a mobile-first appointment-booking flow for the NivaasCare home-services concept.
+For my second UI/UX task, I made a mobile appointment-booking concept for NivaasCare.
 
-The experience guides a user through:
-- Choosing a service and specialist.
-- Selecting a date and available time slot.
-- Entering an address and contact details.
-- Reviewing the request and seeing a confirmation screen.
+The flow covers choosing a service, selecting a specialist, picking a date and time, entering an address and reviewing the request. I also made a small interactive demo so the steps can be tried in a browser.
 
-I built an interactive front-end prototype to demonstrate these steps. It is a concept demo only: it does not create real appointments or transmit/store personal data.
+It is only a front-end concept. It does not place real appointments or send/store personal details.
 
-Interactive prototype: https://abhisingh222.github.io/FUTURE_UIUX_01/task-2/
-Case study: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-2-case-study.md
+Interactive demo: https://abhisingh222.github.io/FUTURE_UIUX_01/task-2/  
+Case study: https://github.com/abhisingh222/FUTURE_UIUX_01/blob/main/docs/task-2-case-study.md  
 Canva design: https://canva.link/xtzj8f550v7avpk
 
-This project helped me explore mobile-first interaction design, form validation and a step-by-step booking journey.
+This task gave me practice with mobile-first layouts, form validation and step-by-step interactions.
 
-Tag: Future Interns (select the official organization page in LinkedIn)
+Tag the official Future Interns page before publishing.  
 #MobileUX #UIDesign #InteractionDesign #FutureInterns
 
-## Publishing checklist
+## Before posting
 
-- [ ] Add genuine Task 1 screenshots from the website/design.
-- [ ] Add genuine Task 2 screenshots from the booking prototype/design.
-- [ ] Check the selected official Future Interns organization mention.
-- [ ] Review both captions and project links.
-- [ ] Publish each post from the connected personal LinkedIn profile.
-- [ ] Copy each public LinkedIn post URL into the final submission checklist and portal.
+- Add genuine screenshots for each project.
+- Check that the Future Interns page is tagged correctly.
+- Open each project link once before publishing.
+- Publish the posts from the intended LinkedIn profile.
+- Copy the public post links into the submission checklist.
