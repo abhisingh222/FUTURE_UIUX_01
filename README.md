@@ -1,49 +1,43 @@
-# FUTURE_UIUX_01 — NivaasCare UI/UX Projects
+# NivaasCare — UI/UX Internship Projects
 
-This repository brings together the NivaasCare website and booking-app work prepared for the Future Interns UI/UX tasks. NivaasCare is a fictional Delhi NCR home-services idea created for the project.
+This repository contains two UI/UX projects I worked on for the Future Interns internship. NivaasCare is a fictional home-services idea for Delhi NCR. I used Canva for the visual screens and GitHub Pages for the website and booking demos.
 
-## Task 1 — Local Service Business Website Redesign
-- [Live website](https://abhisingh222.github.io/FUTURE_UIUX_01/)
-- [Task 1 case study](docs/task-1-case-study.md)
-- [UX design rationale](docs/design-rationale.md)
-- [Canva website UI draft — edit](https://www.canva.com/d/7XdsBVL-1NScyLh) | [view](https://canva.link/1az33375mmi6cz7)
-- [Previous Figma file](https://www.figma.com/design/pftUOxZ0eThvlpzZTweT97)
+## Task 1 — Home-services website
 
-The Canva file has six pages covering the homepage, services and estimate journey on desktop and mobile. The Home, Services and Contact/Estimate screens were reviewed from the screenshots shared, and the public view link and visible navigation were confirmed by the user. The live site is the interactive version.
+The idea was to make it easier for someone to understand the services and send an estimate request.
 
-## Task 2 — Mobile App UI for Appointment Booking
-- [Open the mobile appointment-booking prototype](https://abhisingh222.github.io/FUTURE_UIUX_01/task-2/)
-- [Task 2 case study and UX rationale](docs/task-2-case-study.md)
-- [Canva mobile app UI draft — edit](https://www.canva.com/d/IiK569DgrYIoA0t) | [view](https://canva.link/xtzj8f550v7avpk)
+- [Open the live website](https://abhisingh222.github.io/FUTURE_UIUX_01/)
+- [Read the Task 1 case study](docs/task-1-case-study.md)
+- [Read the design rationale](docs/design-rationale.md)
+- [View the Canva design](https://canva.link/1az33375mmi6cz7)
+- [Open the Canva edit link](https://www.canva.com/d/7XdsBVL-1NScyLh)
 
-The Canva file has eight screens: welcome, service, specialist, date and time, address, review, contact details and confirmation. Names, ratings, prices, dates and contact details shown in the design are examples. The user tested the live prototype with sample information and confirmed that the booking flow works. All eight Canva screens were visually reviewed from screenshots; the date/time was aligned to Wednesday, 16 December 2026 at 10:30 AM across scheduling, review and confirmation, and the confirmation copy now clearly says “Demo request complete”. The form checks the name and 10-digit mobile number, but this is still a front-end demo: it does not create a real appointment or send or store personal data.
+The Canva design has six pages for the desktop and mobile versions of the home, services and estimate screens. The live website shows the working navigation and enquiry flow.
 
-## Task 3 — CRM / Client Management Dashboard UI
-- [Open the responsive CRM dashboard prototype](https://abhisingh222.github.io/FUTURE_UIUX_01/task-3/)
-- [Task 3 case study and UX rationale](docs/task-3-case-study.md)
-- [Canva CRM dashboard UI — edit](https://www.canva.com/d/aUbahMdKA_YKehp) | [view](https://www.canva.com/d/o2_dKESw3AWpa7L)
+## Task 2 — Mobile appointment-booking app
 
-The Canva design now contains five pages: dashboard overview, leads & pipeline, clients & accounts, tasks & follow-ups, and a combined workflow summary. The visual pages use illustrative CRM records only. The responsive web prototype includes view switching, lead search/filtering, add-lead validation and task completion interactions. It does not connect to a live CRM, send email, persist records on a server or schedule real reminders.
+For this task, I made a mobile booking concept that takes a user through service selection, scheduling, address details and a final review.
 
-## Repository structure
-- `index.html`, `services.html`, `contact.html` — Task 1 website pages.
-- `styles.css`, `script.js` — Task 1 website styles and interactions.
-- `task-2/index.html` — Task 2 interactive mobile booking prototype.
-- `task-3/index.html` — Task 3 interactive CRM dashboard prototype.
-- `docs/design-rationale.md` — Task 1 rationale.
-- `docs/task-1-case-study.md` — Task 1 case study and QA checklist.
-- `docs/task-2-case-study.md` — Task 2 case study and UX rationale.
-- `docs/task-3-case-study.md` — Task 3 case study and UX rationale.
+- [Open the booking demo](https://abhisingh222.github.io/FUTURE_UIUX_01/task-2/)
+- [Read the Task 2 case study](docs/task-2-case-study.md)
+- [View the Canva design](https://canva.link/xtzj8f550v7avpk)
+- [Open the Canva edit link](https://www.canva.com/d/IiK569DgrYIoA0t)
+- [Read the design notes](docs/task-2-figma-design-spec.md)
 
-## Important prototype note
-NivaasCare is a fictional concept. Service details, prices, specialist profiles, ratings, availability and contact information are sample content, not verified business information. Task 1's enquiry form and Task 2's appointment flow are front-end demonstrations only. They do not send or store personal data, create real bookings, or contact service providers. Northstar CRM records are fictional and do not connect to a live CRM.
+The Canva design has eight mobile screens. The GitHub Pages version is a separate interactive demo. Both use sample content, and the booking demo does not create a real appointment or send/store personal details.
 
-## Internship submission
-The internship handbook specifies the UI/UX repository naming pattern `FUTURE_UX_TaskNumber` (for example, `FUTURE_UX_02`). The selection email also references `FUTURE_UIUX_01`. This combined working repository retains the email's original repository name; confirm the portal's exact per-task repository expectation before final submission.
+## Files in this repository
 
-## Final project and submission resources
-- [Final submission checklist](docs/final-submission-checklist.md)
-- [QA evidence and prototype limitations](docs/qa-and-prototype-limitations.md)
-- [LinkedIn project update drafts](docs/linkedin-post-drafts.md)
+- `index.html`, `services.html`, `contact.html` — Task 1 pages.
+- `styles.css`, `script.js` — Task 1 styling and interactions.
+- `task-2/index.html` — Task 2 booking demo.
+- `task-3/index.html` and `docs/task-3-case-study.md` — an additional CRM practice project, not part of the Task 1 and Task 2 submission described above.
+- `docs/` — case studies, design notes, QA notes and submission checklist.
 
-The user has confirmed the main Task 1 and Task 2 website flows in a browser. On 25 December 2026, the user confirmed that both updated Task 1 and Task 2 Canva public view links open in an incognito/private browser session without requiring Canva login. The eight Task 2 Canva screens have been reviewed from screenshots and the date/time and demo-confirmation wording corrections have been saved. Task 3 Canva pages still need visual review. Both updated Canva public view links have been confirmed by the user in a private-window session. The official portal submission and the repository naming requirement have not yet been confirmed. 
+## A note about the demos
+
+NivaasCare is a fictional project, not a real service provider. Names, prices, service details, availability and contact information are examples. The Task 1 form only shows a demo message. The Task 2 flow only demonstrates the booking experience. Neither project is connected to a backend, payment system, real calendar or service team.
+
+## Before submitting
+
+The repository is public and the Task 1 and Task 2 Canva view links have been checked by the user in a private browser window. The remaining steps are to publish the two LinkedIn posts, confirm the repository naming requirement with Future Interns, and submit through the official portal. See the [submission checklist](docs/final-submission-checklist.md).
