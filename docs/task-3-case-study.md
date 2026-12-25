@@ -5,7 +5,7 @@
 Northstar CRM is a responsive CRM dashboard concept for a small creative agency. It brings lead tracking, client information and follow-up tasks into one workspace.
 
 - [Open the interactive demo](https://abhisingh222.github.io/FUTURE_UIUX_01/task-3/)
-- [View the five-page Canva design](https://www.canva.com/d/vh7YjFL-7_hQiud)
+- [View the five-page Canva design](https://canva.link/7s83t3c7lj9b348)
 - [Open the Canva edit link](https://www.canva.com/design/DAHcsSqiqcA/6AzOvXVgimFpiVV2At40nw/edit)
 - [Open the GitHub repository](https://github.com/abhisingh222/FUTURE_UIUX_01)
 
