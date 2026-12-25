@@ -1,24 +1,36 @@
-# QA Notes and Prototype Limitations
+# QA notes — Tasks 1 and 2
 
-## Evidence currently available
-- **Task 1:** The user manually checked the NivaasCare website's Home, Services and Contact / Estimate journey and responsive layout. The enquiry form is a front-end demonstration.
-- **Task 2 live prototype:** The user tested the booking flow with sample details and confirmed that it reaches the demo confirmation state. The form checks for a name of at least two characters and an Indian mobile number with exactly 10 digits. The validation update was deployed to GitHub Pages on 4 Dec 2026.
-- **Task 2 Canva design:** All eight screens were visually reviewed from screenshots supplied in the conversation. The date/time inconsistency was corrected so the scheduling, review and confirmation screens show Wednesday, 16 December 2026 at 10:30 AM. The contact-details copy was clarified and the confirmation heading now reads “Demo request complete”. The sample Noida address is consistent across the address, review and confirmation screens.
-- **Task 2 sharing:** On 25 December 2026, the user confirmed that both updated Task 1 and Task 2 Canva public view links open in an incognito/private browser session without requiring Canva login.
-- **Task 3:** The user confirmed the dashboard, Leads / Clients views, search/filters and Add Lead form during browser checks. The CRM prototype is a front-end demonstration only.
-- **Task 1 Canva:** The design has six pages covering desktop and mobile Home, Services and Contact/Estimate. The user supplied screenshots covering those screens and confirmed that the public reviewer link opened.
-- **Task 3 Canva:** The design has five pages: dashboard workflow summary, Leads & Pipeline, Clients & Accounts, and Tasks & Follow-ups. Its visual review remains pending.
+These notes describe the checks completed so far. They are manual checks, not automated test results.
 
-## What this QA note does not claim
-- These are manual checks and screenshot reviews, not automated browser tests.
-- It does not claim production readiness, backend integration, data persistence, email delivery, real appointment booking or real reminders.
-- It does not claim the Canva pages are fully wired clickable prototypes.
-- It does not claim Figma prototypes are complete.
-- A successful GitHub file update is not proof that a website deployment has completed.
-- Both updated Task 1 and Task 2 Canva view links were confirmed by the user to open in a signed-out/private browser session.
+## Task 1 — Website
 
-## Remaining checks before submission
-- Re-open the refreshed Task 2 Canva view link in a signed-out/private browser session to confirm reviewer access after the design update.
-- Confirm the official portal's repository naming requirement. The handbook and selection email previously used different repository patterns.
-- Complete the official portal submission through the account holder's own account and retain the submission receipt.
-- Task 3 visual review is outside the current Task 1 + Task 2 submission scope.
+- The Home, Services and Request an estimate pages are in the repository.
+- The main navigation and estimate journey were checked by the user.
+- The service links can preselect a service in the enquiry form.
+- The mobile navigation and responsive layout were checked by the user.
+- The Canva design has six pages for desktop and mobile layouts.
+- The user confirmed that the Task 1 Canva view link opens in a private browser window.
+
+## Task 2 — Booking demo
+
+- The user tested the main flow with sample details and reached the demo confirmation screen.
+- The form checks the name and requires exactly 10 digits for the mobile number.
+- A time slot is disabled to demonstrate an unavailable option.
+- The Canva design has eight screens. The user reviewed the screens from supplied screenshots.
+- The user confirmed that the Task 2 Canva view link opens in a private browser window.
+
+## Things these checks do not prove
+
+- No automated browser or accessibility test has been run.
+- The projects are not connected to a backend.
+- The Task 1 form does not send an enquiry.
+- The Task 2 demo does not create an appointment or check real availability.
+- The prototypes do not store personal details or send notifications.
+- The Canva screens are visual designs; the separate GitHub Pages demos provide the interactions.
+
+## Still to do before submission
+
+- Publish the Task 1 and Task 2 LinkedIn posts and save their public URLs.
+- Confirm the repository naming format with Future Interns because the handbook and selection email previously showed different formats.
+- Complete the official portal submission and save its confirmation.
+- Recheck both live demos on a phone-sized screen before final submission.
